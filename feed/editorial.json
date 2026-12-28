@@ -1,0 +1,770 @@
+{
+ "briefs": {
+  "uk": "A cyber attack on Vodafone, rail disruption and Northern Ireland's future lead the UK news. Health stories cover maternity cover at night and rising liver disease.",
+  "world": "The US build-up near Cuba, Israeli strikes in Lebanon and renewed attacks on Kyiv dominate. Ebola in DR Congo and the Gaza aid records get far less public attention.",
+  "europe": "Russian strikes have resumed on Kyiv, and Finland and Poland report new incursions. A student-backed candidate has declared victory in Serbia.",
+  "us": "Trump will let AI chip curbs become law without signing them. A powerful storm is heading for the north-east.",
+  "mideast": "Israel is striking Lebanon while facing violent protests at home. Records reportedly show it missed Gaza aid targets, and the US is seeking talks with Iran.",
+  "asia": "Bangladesh braces for Sheikh Hasina's planned return today. Singapore has charged a firm over Nvidia chips, and record snow has hit the Himalayas.",
+  "africa": "Ebola deaths in DR Congo have passed 7,000. Sudan accuses Ethiopia over border fighting, and Cameroon has detained concert organisers after a deadly crush.",
+  "americas": "Cuba says it will not surrender as US forces gather. A mudslide in Peru has killed 73 people."
+ },
+ "stories": [
+  {
+   "id": "cuba",
+   "title": "Trump says US has a 'chance to free Cuba' as forces build up",
+   "summary": "US military aircraft have deployed near Cuba, and a fuel shipment bound for the island was seized in the Dominican Republic. Cuba's president says there will be no surrender. Democrats and some Republicans oppose an attack.",
+   "why": "A US strike on Cuba would be a major escalation close to the American mainland.",
+   "region": "americas",
+   "area": "Cuba",
+   "topic": "Conflict",
+   "importance": 95,
+   "compare": {
+    "agree": "US forces are gathering near Cuba and tension is rising.",
+    "differ": "Trump's phrase leads much UK and US coverage, while the BBC leads on his UN ambassador calling Cuba's regime 'shaky'. Al Jazeera headlines the Caribbean offer to mediate, and China's CGTN leads on Cuba's vow not to surrender.",
+    "missing": "No outlet's headline confirms that an attack has been ordered."
+   },
+   "global": true,
+   "drop": "mark cuban"
+  },
+  {
+   "id": "hezbollah",
+   "title": "Israel kills Hezbollah's top military commander near Beirut",
+   "summary": "Crowds gathered for the funeral after an Israeli strike south of Beirut. Israel then launched further strikes on eastern Lebanon and says it will continue 'without mercy'.",
+   "why": "The BBC calls it the most significant attack on Hezbollah since Gadi Eisenkot became Israel's prime minister this month.",
+   "region": "mideast",
+   "area": "Lebanon",
+   "topic": "Conflict",
+   "importance": 92,
+   "compare": {
+    "agree": "The commander was killed and Hezbollah has confirmed it.",
+    "differ": "DW and AP report a targeted strike. The Washington Post stresses fears of renewed fighting, and BBC video shows defiance among mourners. CGTN carries reports of clashes in Beirut.",
+    "missing": "How Hezbollah will respond is still unclear."
+   },
+   "global": true
+  },
+  {
+   "id": "kyiv",
+   "title": "Russia hits Kyiv as the Christmas truce ends",
+   "summary": "Russian missiles killed one person and wounded 13 in Kyiv after the ceasefire expired. Ukraine says it struck Russia using only home-made missiles for the first time, and warns of a 'massive' attack before New Year.",
+   "why": "The end of the truce raises the risk of heavy strikes before the next planned ceasefire.",
+   "region": "europe",
+   "area": "Ukraine",
+   "topic": "Conflict",
+   "importance": 93,
+   "compare": {
+    "agree": "The truce is over and both sides are striking again.",
+    "differ": "AP and France 24 lead on the Kyiv casualties. BBC, Reuters and DW lead on Ukraine's own missiles. Al Jazeera carries Ukraine's claim that North Korean missiles were used.",
+    "missing": "Claims about weapons and targets come mostly from the two governments."
+   },
+   "global": true
+  },
+  {
+   "id": "nato-drones",
+   "title": "Finland and Poland report new Russian incursions",
+   "summary": "Finland is investigating a suspected new airspace violation. It says an object it shot down earlier was 'highly likely' a Russian cruise missile. Poland says a Russian drone crashed on its territory.",
+   "why": "Both are Nato members, so repeated incidents test how the alliance responds.",
+   "region": "europe",
+   "area": "Finland and Poland",
+   "topic": "Security",
+   "importance": 80,
+   "compare": {
+    "agree": "Officials in both countries treat Russia as the likely source.",
+    "differ": "The Telegraph puts 'Russian drone' in quotation marks and CGTN says 'suspected'. Euromaidan Press reports that Poland blames Ukrainian jamming for the drone going astray.",
+    "missing": "Whether either incident was deliberate has not been established."
+   },
+   "global": true
+  },
+  {
+   "id": "serbia",
+   "title": "Student-backed candidate declares victory in Serbia",
+   "summary": "Radomir Saičić won about 84% of the presidential vote, according to preliminary figures from the pollster CRTA. He has promised to be president for everyone.",
+   "why": "It would be a decisive win for the student protest movement.",
+   "region": "europe",
+   "area": "Serbia",
+   "topic": "Politics",
+   "importance": 74,
+   "compare": {
+    "agree": "Saičić is far ahead and has claimed victory.",
+    "differ": "Reuters said he was 'set to win', while Al Jazeera and the BBC say he has declared victory. CNN and France 24 stress the deadly arms factory blast. Democracy Now! reports a planned EU inquiry into it after US intelligence linked Russia.",
+    "missing": "The figures cited are preliminary, not final official results."
+   },
+   "global": true
+  },
+  {
+   "id": "chips",
+   "title": "Trump will let AI chip export curbs become law unsigned",
+   "summary": "Trump says the bill limiting AI chip sales to China would damage relations with Beijing. He won't sign it, but will let it become law. Reuters says stock markets were hesitant.",
+   "why": "Chip controls affect China relations, Taiwan and the whole AI industry.",
+   "region": "us",
+   "area": "",
+   "topic": "Technology",
+   "importance": 78,
+   "compare": {
+    "agree": "The bill is expected to take effect without his signature.",
+    "differ": "Most lead on Trump's decision. The WSJ leads on his warning that a Chinese invasion of Taiwan would be 'inevitable', and Axios on a warning of World War III. CGTN highlights objections from allies.",
+    "missing": "The warnings about Taiwan are Trump's own predictions."
+   },
+   "global": true
+  },
+  {
+   "id": "storm",
+   "title": "Nor'easter threatens US cities in busy travel week",
+   "summary": "New York, Philadelphia and Washington are under flood watches as a storm that could become a 'bomb cyclone' approaches. Fox Weather says it threatens more than 60 million people.",
+   "why": "It could disrupt travel for millions, days after another storm.",
+   "region": "us",
+   "area": "Northeast",
+   "topic": "Weather",
+   "importance": 66,
+   "compare": {
+    "agree": "A strong storm is on the way at a busy time.",
+    "differ": "The BBC and Guardian describe a powerful storm. CNN, USA Today and Fox Weather lead on 'bomb cyclone' potential.",
+    "missing": "How strong it becomes, and where it hits hardest, remains uncertain."
+   }
+  },
+  {
+   "id": "somalia",
+   "title": "Trump plans to ban money transfers to Somalia",
+   "summary": "Trump says he will sign an order stopping remittances from the US. The BBC puts total overseas transfers to Somalia at about $2bn a year.",
+   "why": "Many Somali families rely on money sent by relatives abroad.",
+   "region": "us",
+   "area": "",
+   "topic": "Politics",
+   "importance": 68,
+   "compare": {
+    "agree": "The ban has been announced as a plan.",
+    "differ": "Reuters, CNN and Breitbart use similar wording. AP and PBS present it as a national security move.",
+    "missing": "The order's start date and legal basis are not clear from the coverage found."
+   },
+   "global": true
+  },
+  {
+   "id": "airforce",
+   "title": "Secret US report finds Air Force unprepared for Iran war",
+   "summary": "A secret RAND study found the US Air Force was unprepared for the Iran war and is vulnerable in a conflict with China, the New York Times reported.",
+   "why": "It questions US readiness as tension rises over Cuba and Taiwan.",
+   "region": "us",
+   "area": "",
+   "topic": "Security",
+   "importance": 60,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": "The coverage found traces back to one New York Times report about a secret document."
+   }
+  },
+  {
+   "id": "epstein",
+   "title": "Fight over unreleased Epstein files continues",
+   "summary": "Democrats and the US Justice Department are in dispute over records that have not been released.",
+   "why": "The row over openness is heading into the new Congress.",
+   "region": "us",
+   "area": "",
+   "topic": "Politics",
+   "importance": 58,
+   "compare": {
+    "agree": "The two sides are publicly at odds over the release.",
+    "differ": "Politico and CNN describe a dispute between Democrats and officials. The incoming oversight chair calls it a 'cover-up'.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "israel-protest",
+   "title": "Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "summary": "Dozens were hurt as demonstrators broke through barricades onto the main highway. Prime Minister Gadi Eisenkot has promised a firm response.",
+   "why": "Netanyahu says rallies will continue until the new government falls.",
+   "region": "mideast",
+   "area": "Israel",
+   "topic": "Politics",
+   "importance": 76,
+   "compare": {
+    "agree": "The rally turned violent and people were injured.",
+    "differ": "Most outlets focus on clashes with police. Middle East Eye focuses on fears of anti-Arab violence.",
+    "missing": ""
+   },
+   "global": true
+  },
+  {
+   "id": "riyadh",
+   "title": "Missile debris kills two women in Riyadh",
+   "summary": "Saudi officials say debris from an intercepted Houthi missile killed two women and hurt 24 people.",
+   "why": "The BBC says these are the first deaths in the Saudi capital from this fighting since October.",
+   "region": "mideast",
+   "area": "Saudi Arabia",
+   "topic": "Conflict",
+   "importance": 77,
+   "compare": {
+    "agree": "Two women died after a missile was intercepted.",
+    "differ": "Most lead on the deaths in Riyadh. Middle East Eye focuses on civilians hurt in the fighting around Taiz in Yemen.",
+    "missing": "The account of the interception comes from Saudi officials."
+   },
+   "global": true
+  },
+  {
+   "id": "iran",
+   "title": "US seeks direct talks with Iran",
+   "summary": "Vice-President Vance and Treasury Secretary Bessent wrote to Iran's leaders seeking direct talks, the New York Times reports. Iranian media say Tehran ignored the offer. Oil prices fell.",
+   "why": "Talks could decide whether the conflict grows.",
+   "region": "mideast",
+   "area": "Iran",
+   "topic": "Diplomacy",
+   "importance": 79,
+   "compare": {
+    "agree": "The US has sought direct contact.",
+    "differ": "The New York Times reports the US letter. Rudaw, citing Revolutionary Guard media, says Iran ignored the offer.",
+    "missing": "Accounts rely on officials and state-linked media."
+   },
+   "global": true
+  },
+  {
+   "id": "ebola",
+   "title": "Ebola deaths pass 7,000 in DR Congo",
+   "summary": "Government data shows the outbreak has killed more than 7,000 people. Reported cases have passed 14,000, and Le Monde calls it the country's fastest-growing.",
+   "why": "It is described as a record outbreak and is still spreading.",
+   "region": "africa",
+   "area": "DR Congo",
+   "topic": "Health",
+   "importance": 88,
+   "compare": {
+    "agree": "The death toll and its government source match across outlets.",
+    "differ": "Coverage is very similar.",
+    "missing": "It does not appear in the social trend lists checked, despite the scale."
+   },
+   "global": true
+  },
+  {
+   "id": "cameroon",
+   "title": "Organisers held after 21 die in Cameroon concert crush",
+   "summary": "A minister says far more people arrived at the stadium than it could hold, before a show by the French rapper Tiakola.",
+   "why": "It raises questions about safety at large events.",
+   "region": "africa",
+   "area": "Cameroon",
+   "topic": "Disaster",
+   "importance": 70,
+   "compare": {
+    "agree": "Outlets report at least 21 dead.",
+    "differ": "Early reports focused on the toll. The BBC now leads on the detentions.",
+    "missing": "Overcrowding is the government's account so far."
+   },
+   "global": true
+  },
+  {
+   "id": "chad",
+   "title": "Boko Haram kills 56 soldiers in Chad",
+   "summary": "Chad's army says militants attacked near the Niger border. Its president says the attackers fled to Niger.",
+   "why": "Jihadist violence is rising again around Lake Chad.",
+   "region": "africa",
+   "area": "Chad",
+   "topic": "Conflict",
+   "importance": 71,
+   "compare": {
+    "agree": "Outlets report the same toll of 56, from the army.",
+    "differ": "",
+    "missing": ""
+   },
+   "global": true
+  },
+  {
+   "id": "sudan",
+   "title": "Sudan accuses Ethiopia as thousands flee border town",
+   "summary": "Nearly 5,000 people left Gallabat in one day, according to the UN. Sudan accuses Ethiopia of backing an attack there by the paramilitary RSF.",
+   "why": "Sudan's civil war could draw in a neighbour.",
+   "region": "africa",
+   "area": "Sudan",
+   "topic": "Conflict",
+   "importance": 81,
+   "compare": {
+    "agree": "Thousands have fled and the border fighting is getting worse.",
+    "differ": "Sudan's accusation leads some reports, while Middle East Eye and Anadolu lead on displacement. Al Jazeera asks whether Ethiopia could be drawn in.",
+    "missing": "Few UK mainstream outlets were found covering it."
+   },
+   "global": true
+  },
+  {
+   "id": "hasina",
+   "title": "Bangladesh on edge before Sheikh Hasina's planned return",
+   "summary": "The ousted prime minister plans to return from India today, despite a death sentence. The army has been called in as violence flares, and Bangladesh has vowed to arrest her.",
+   "why": "Her return could set off a wider political crisis.",
+   "region": "asia",
+   "area": "Bangladesh",
+   "topic": "Politics",
+   "importance": 77,
+   "compare": {
+    "agree": "She plans to return and security has been stepped up.",
+    "differ": "The BBC describes unrest in a border town, while Bloomberg says the army has been called in. Al Jazeera asks why she would return despite a death sentence.",
+    "missing": "Whether she will actually travel is not confirmed."
+   },
+   "global": true
+  },
+  {
+   "id": "himalaya",
+   "title": "Record Himalayan snow and rain kills at least 12",
+   "summary": "Avalanches and landslides have followed record snow and rain. DW says Srinagar in Kashmir had its heaviest snowfall in decades. Experts link the weather to El Niño.",
+   "why": "More slides are possible, with communities and travellers at risk.",
+   "region": "asia",
+   "area": "Himalayas",
+   "topic": "Weather",
+   "importance": 62,
+   "compare": {
+    "agree": "Heavy snow has been deadly across the region.",
+    "differ": "",
+    "missing": "Death tolls vary between reports."
+   },
+   "global": true
+  },
+  {
+   "id": "rail",
+   "title": "Rail disruption hits northern England and Scotland",
+   "summary": "Passengers were urged to avoid Sunday travel across northern England and into Scotland. Rail authorities warned of severe disruption and very busy services.",
+   "why": "Check your journey before travelling today, as Sunday's problems may carry over.",
+   "region": "uk",
+   "area": "North of England",
+   "topic": "Transport",
+   "importance": 72,
+   "compare": {
+    "agree": "Passengers were told to avoid the affected routes.",
+    "differ": "The Telegraph's headline blames strikes. The BBC stresses disruption and crowded trains, and LBC quotes 'exceptionally bad' disruption.",
+    "missing": "Knock-on effects for today are not clear from the coverage."
+   }
+  },
+  {
+   "id": "vodafone",
+   "title": "Vodafone cyber attack exposes customer details",
+   "summary": "The company says information was accessed in an attack before Christmas. The Independent reports that up to 25,000 customers are affected.",
+   "why": "Customers may face scam calls and emails. Be wary of anyone asking for details.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Business",
+   "importance": 78,
+   "compare": {
+    "agree": "Customer information was accessed.",
+    "differ": "The Guardian leads on Vodafone's phrase 'limited information about some customers'. The Independent leads on up to 25,000 people affected. Sky News asks how worried customers should be.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "borderpoll",
+   "title": "UK sees 'no basis' for Northern Ireland border poll",
+   "summary": "Officials say nothing suggests a majority wants to leave the UK. Simon Harris says Ireland will step up planning for unity in the new year.",
+   "why": "Mr Harris is expected to become taoiseach, so the issue will grow.",
+   "region": "uk",
+   "area": "Northern Ireland",
+   "topic": "Politics",
+   "importance": 76,
+   "compare": {
+    "agree": "London's position has not changed.",
+    "differ": "Most lead on London's statement. The Telegraph leads on Mr Harris wanting steps towards a united Ireland.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "poll",
+   "title": "Large poll puts Labour close to another majority",
+   "summary": "A large seat poll suggests Labour is near a majority under Andy Burnham, though GB News says it would lose nearly 100 seats.",
+   "why": "It feeds talk of an early election in 2027.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Politics",
+   "importance": 72,
+   "compare": {
+    "agree": "Labour would lose seats but stay close to a majority.",
+    "differ": "The Mirror calls it a 'hammer blow to Farage'. GB News says Reform is within 'striking distance'. The Telegraph highlights a poll with the Tories ahead of Reform.",
+    "missing": "Polls are a snapshot, and the headlines may refer to different surveys."
+   }
+  },
+  {
+   "id": "assets",
+   "title": "Burnham pushes Europe to release Russian assets",
+   "summary": "The prime minister wants frozen Russian money used for Ukraine, saying it would 'change the game'. Reports put the sum at about £223bn.",
+   "why": "It would be a large new source of funds for Kyiv.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Politics",
+   "importance": 73,
+   "compare": {
+    "agree": "Burnham is pressing European allies to act.",
+    "differ": "The Guardian says he 'vows to speed up efforts', while the Telegraph says he 'pressures' allies.",
+    "missing": "European agreement has not been reported."
+   }
+  },
+  {
+   "id": "water",
+   "title": "England faces more water restrictions this summer",
+   "summary": "The Environment Agency says hosepipe bans could continue into summer unless heavy rain falls.",
+   "why": "Another dry year would affect homes, farms and wildlife.",
+   "region": "uk",
+   "area": "England-wide",
+   "topic": "Environment",
+   "importance": 64,
+   "compare": {
+    "agree": "The warning depends on how much rain falls.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "reform-data",
+   "title": "Reform UK reported to watchdog over petition data",
+   "summary": "The Guardian reports claims that the party used petitions to harvest people's data.",
+   "why": "It concerns how political parties collect and use personal information.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Politics",
+   "importance": 52,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": "Only the Guardian was found reporting this. The claims are not proven."
+   }
+  },
+  {
+   "id": "snow",
+   "title": "Snow possible as UK turns colder this week",
+   "summary": "Temperatures will drop after a very mild December, with some wintry hazards possible. The Standard reports snow is forecast for London around New Year.",
+   "why": "It could affect New Year travel.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Weather",
+   "importance": 66,
+   "compare": {
+    "agree": "Colder weather is on the way.",
+    "differ": "Local titles focus on their own areas. Some video headlines ask about snow in the south.",
+    "missing": "Where snow will settle is uncertain."
+   }
+  },
+  {
+   "id": "cruxton",
+   "title": "Man, 19, charged with murder of Archie Cruxton",
+   "summary": "Archie, 17, was stabbed in Eltham, south-east London. Adam Salah is due before magistrates on Monday.",
+   "why": "A court hearing is expected today.",
+   "region": "uk",
+   "area": "London",
+   "topic": "Crime",
+   "importance": 58,
+   "compare": {
+    "agree": "Outlets report the same charge and victim.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "policecar",
+   "title": "Family mourn teenager killed by police car in London",
+   "summary": "His family say he was coming home for Christmas when he was hit.",
+   "why": "Deaths involving police raise questions of accountability.",
+   "region": "uk",
+   "area": "London",
+   "topic": "Crime",
+   "importance": 57,
+   "compare": {
+    "agree": "He was struck while on his way home.",
+    "differ": "Most outlets lead on the family's words.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "fire",
+   "title": "Three arrested after fatal Gainsborough house fire",
+   "summary": "Two men, aged 40 and 52, died in the Lincolnshire fire on Christmas Day.",
+   "why": "Police are investigating how it started.",
+   "region": "uk",
+   "area": "East Midlands",
+   "topic": "Crime",
+   "importance": 54,
+   "compare": {
+    "agree": "Three people have been arrested.",
+    "differ": "",
+    "missing": "The cause has not been confirmed."
+   }
+  },
+  {
+   "id": "aycliffe",
+   "title": "Arrest after Christmas Day killing in Newton Aycliffe",
+   "summary": "A man in his 40s was found dead in the County Durham town on Friday. Police had been searching for a 25-year-old.",
+   "why": "A murder investigation is under way.",
+   "region": "uk",
+   "area": "North East",
+   "topic": "Crime",
+   "importance": 50,
+   "compare": {
+    "agree": "A man has been arrested.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "birmingham",
+   "title": "Man charged over Birmingham Christmas Eve stabbing",
+   "summary": "A man was stabbed to death at a home in the city.",
+   "why": "The case now moves to court.",
+   "region": "uk",
+   "area": "West Midlands",
+   "topic": "Crime",
+   "importance": 48,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "glasgow",
+   "title": "Navy warship HMS Glasgow takes on water at shipyard",
+   "summary": "The new frigate flooded at BAE Systems' yard in Scotstoun. The company says all the water has been pumped out.",
+   "why": "An investigation will look at what went wrong.",
+   "region": "uk",
+   "area": "Scotland",
+   "topic": "Defence",
+   "importance": 60,
+   "compare": {
+    "agree": "The ship took on water and an investigation has begun.",
+    "differ": "",
+    "missing": "The extent of any damage has not been reported."
+   }
+  },
+  {
+   "id": "megaspeed",
+   "title": "Singapore charges Megaspeed over Nvidia chips",
+   "summary": "The company is accused of conspiring to illegally transfer servers containing Nvidia chips, worth about $162m according to CNA.",
+   "why": "It is the first country to charge the firm, as controls on AI chips tighten.",
+   "region": "asia",
+   "area": "Singapore",
+   "topic": "Technology",
+   "importance": 68,
+   "compare": {
+    "agree": "Outlets report the same charges.",
+    "differ": "The BBC also mentions a former executive's affair with Nvidia's boss, Jensen Huang. Others focus on the charges.",
+    "missing": "The charges have not been proven in court."
+   },
+   "global": true
+  },
+  {
+   "id": "japan",
+   "title": "Japan executes two prisoners",
+   "summary": "One was the man convicted of the 2016 care home killings.",
+   "why": "Japan still uses the death penalty, which most wealthy democracies have abolished.",
+   "region": "asia",
+   "area": "Japan",
+   "topic": "Crime",
+   "importance": 56,
+   "compare": {
+    "agree": "Headlines are nearly identical, and several use AP's report.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "peru",
+   "title": "Peru mudslide death toll rises to 73",
+   "summary": "Heavy rain triggered the mudslide. In neighbouring Ecuador, landslides have killed at least 17 people, the Guardian reports.",
+   "why": "Extreme weather is hitting several South American countries.",
+   "region": "americas",
+   "area": "Peru",
+   "topic": "Disaster",
+   "importance": 72,
+   "compare": {
+    "agree": "The toll has kept rising as rescuers search.",
+    "differ": "Older reports give lower figures, from 61 to 70.",
+    "missing": ""
+   },
+   "global": true
+  },
+  {
+   "id": "gaza",
+   "title": "Israel missed Gaza aid targets, its own data reportedly shows",
+   "summary": "Reports say Israeli military records show aid was restricted for months despite the ceasefire deal. France 24 reports strikes that killed at least 11 people.",
+   "why": "Aid levels were a central part of the ceasefire.",
+   "region": "mideast",
+   "area": "Gaza",
+   "topic": "Conflict",
+   "importance": 85,
+   "compare": {
+    "agree": "Several outlets describe the same military records.",
+    "differ": "Anadolu says Israel 'misses' its target, while The Cradle alleges 'systematic starvation'. Drop Site and Middle East Eye report bombing near a church. Novara reports a baby's death from hypothermia.",
+    "missing": "Few UK mainstream outlets were found covering the records, and no Israeli response appeared in the headlines seen."
+   },
+   "global": true
+  },
+  {
+   "id": "liver",
+   "title": "Alcohol-related liver disease surges among over-60s",
+   "summary": "Treatment for this age group in England is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "why": "It means more hospital care for a growing group of patients.",
+   "region": "uk",
+   "area": "England-wide",
+   "topic": "Health",
+   "importance": 74,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "tuc",
+   "title": "Workers can't afford more pay cuts, unions warn",
+   "summary": "TUC leader Paul Nowak says the prime minister must put more money in working people's pockets to ease the cost of living.",
+   "why": "It signals pressure over public sector pay in 2027.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Economy",
+   "importance": 73,
+   "compare": {
+    "agree": "Both main reports carry the TUC's warning on real-terms pay cuts.",
+    "differ": "The BBC focuses on public sector workers, the Guardian on the cost of living.",
+    "missing": "No government response appeared in the headlines seen."
+   },
+   "drop": "mojkraj|periskopi"
+  },
+  {
+   "id": "nhsnight",
+   "title": "Mothers at risk from thin night staffing, report says",
+   "summary": "The Telegraph reports that a lack of NHS staff overnight puts mothers at risk. GB News says most trusts don't require a maternity consultant on site at night.",
+   "why": "It concerns the safety of births across the NHS.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Health",
+   "importance": 75,
+   "compare": {
+    "agree": "Both raise concern about night-time maternity cover.",
+    "differ": "",
+    "missing": "No NHS response appeared in the headlines seen."
+   }
+  },
+  {
+   "id": "bank",
+   "title": "Blair believed Sinn Féin knew of 2004 bank raid",
+   "summary": "Newly released Irish state papers cover the reaction to the Northern Bank robbery.",
+   "why": "The papers shed light on a tense time in the peace process.",
+   "region": "uk",
+   "area": "Northern Ireland",
+   "topic": "Politics",
+   "importance": 57,
+   "compare": {
+    "agree": "The files show what leaders believed at the time.",
+    "differ": "The Guardian and Irish News lead on Tony Blair's belief. The Irish Independent leads on Gerry Adams' anger at the claim. The BBC leads on the DUP's focus on power sharing.",
+    "missing": "The papers record beliefs, not proof."
+   }
+  },
+  {
+   "id": "speeding",
+   "title": "Speeding fines in Northern Ireland could double to £120",
+   "summary": "Proposed new laws would raise the penalty. Police say there must be 'more consequences' for drivers.",
+   "why": "It would affect every driver caught speeding there.",
+   "region": "uk",
+   "area": "Northern Ireland",
+   "topic": "Transport",
+   "importance": 54,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "vetting",
+   "title": "Call for tougher police vetting in Scotland",
+   "summary": "A former senior officer wants stricter checks on recruits after officers were jailed for sex attacks, the Daily Record reports.",
+   "why": "Public trust depends on who is allowed to join the police.",
+   "region": "uk",
+   "area": "Scotland",
+   "topic": "Crime",
+   "importance": 56,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": "Only the Daily Record was found reporting this."
+   }
+  },
+  {
+   "id": "deposits",
+   "title": "Most tenants lose some of their deposit",
+   "summary": "The BBC looks at how renters in Scotland can protect deposits, which can be up to two months' rent.",
+   "why": "Some renters stand to lose large sums when they move.",
+   "region": "uk",
+   "area": "Scotland",
+   "topic": "Housing",
+   "importance": 48,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "meningitis",
+   "title": "Parents urge students not to miss vaccine deadline",
+   "summary": "Meg Draper was 18 when she died from meningitis at university in October 2025. Her parents want others to get vaccinated in time.",
+   "why": "Students who qualify may have limited time to act.",
+   "region": "uk",
+   "area": "Wales",
+   "topic": "Health",
+   "importance": 60,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "councillor",
+   "title": "Reform councillor in Wales suspended over licence case",
+   "summary": "Nation.Cymru reports that the first Reform councillor elected in Wales faces prosecution over a licence for a shared house.",
+   "why": "It comes before important elections in Wales.",
+   "region": "uk",
+   "area": "Wales",
+   "topic": "Politics",
+   "importance": 47,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": "Only Nation.Cymru was found reporting this. The case has not been decided."
+   }
+  },
+  {
+   "id": "utopia",
+   "title": "'Utopia City' plan for 880 jobs moves forward",
+   "summary": "The Welsh Government won't call in the plans, so Wrexham councillors will decide.",
+   "why": "It could bring hundreds of jobs to north-east Wales.",
+   "region": "uk",
+   "area": "Wales",
+   "topic": "Business",
+   "importance": 50,
+   "compare": {
+    "agree": "Local outlets agree the decision now rests with councillors.",
+    "differ": "Nation.Cymru calls it a 'major hurdle' cleared.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "thornbury",
+   "title": "Man, 24, dies after Christmas Day crash in Thornbury",
+   "summary": "Two arrested men are under investigation for causing death by dangerous driving, police say.",
+   "why": "A police investigation continues.",
+   "region": "uk",
+   "area": "South West",
+   "topic": "Crime",
+   "importance": 49,
+   "compare": {
+    "agree": "Outlets report the same details.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "mail",
+   "title": "Royal Mail accused of hiding parcels from MP",
+   "summary": "A union says 1,800 parcels were moved out of an overflowing depot before an MP's visit, Novara Media reports.",
+   "why": "It adds to concerns about delivery delays.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Business",
+   "importance": 46,
+   "compare": {
+    "agree": "",
+    "differ": "",
+    "missing": "Only Novara Media was found reporting this. It is the union's claim."
+   }
+  }
+ ]
+}
