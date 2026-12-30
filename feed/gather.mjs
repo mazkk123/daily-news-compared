@@ -25,6 +25,6 @@ await Promise.all(Array.from({length:6},async()=>{while(k<picks.length){const i=
  const c={};const pick=src.sort((a,b)=>pr(a)-pr(b)).filter(x=>{const g=pr(x);c[g]=(c[g]||0)+1;return c[g]<=[2,3,3,6,3][g]}).sort((a,b)=>pr(b)<4&&pr(a)<4?pr(b)-pr(a):pr(a)-pr(b));
  const soc=o.social.filter(x=>s.test(x.t||''));let score=null;
  for(const x of soc){const v=x.site==='Bluesky'?24.5*Math.log10(x.posts||1):x.site==='Mastodon'?40*Math.log10(x.people||1):x.points/8;score=Math.max(score??0,Math.min(100,Math.round(v)))}
- out[i]={id:p.id,outlets:new Set(src.map(x=>x.outlet)).size,sources:pick,social:{score,links:soc.filter(x=>x.site!=='Mastodon').map(x=>({site:x.site,title:x.t,url:x.u})),raw:soc.map(x=>`${x.site} #${x.rank} "${x.t}" ${x.posts?x.posts+' posts':x.people?x.people+' people sharing':x.points+' points'}`)}}}}));
+ out[i]={id:p.id,outlets:new Set(src.map(x=>x.outlet)).size,mix:Object.fromEntries(['main','state','alt'].map(t=>[t,new Set(src.filter(x=>x.type===t).map(x=>x.outlet)).size])),sources:pick,social:{score,links:soc.filter(x=>x.site!=='Mastodon').map(x=>({site:x.site,title:x.t,url:x.u})),raw:soc.map(x=>`${x.site} #${x.rank} "${x.t}" ${x.posts?x.posts+' posts':x.people?x.people+' people sharing':x.points+' points'}`)}}}}));
 if(bad.length)console.error('FAILED',bad);
 console.log(JSON.stringify(out,null,1));
