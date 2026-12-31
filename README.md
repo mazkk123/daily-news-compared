@@ -15,7 +15,7 @@ Then open http://localhost:8000. Opening `index.html` directly won't load the ne
 ## How it stays up to date
 
 - **Daily edition:** Claude writes the ranked stories, summaries and comparisons each morning.
-- **Live headlines:** the `Live headlines` workflow is scheduled every 30 minutes and saves headlines to the `live` branch. It needs no keys. GitHub often runs it hours late, and pauses it after 60 days without a commit.
+- **Live headlines:** the `Live headlines` workflow collects new headlines every 30 minutes and saves them to the `live` branch. It needs no keys. Each run keeps going for about five hours, because GitHub often starts scheduled runs late, so there can still be gaps between runs. GitHub pauses the schedule after 60 days without a commit.
 - **Refresh button:** loads the newest headlines and checks social trends on Bluesky, Mastodon and Hacker News. The page also checks every five minutes while it is open.
 
 Live headlines are not checked, ranked or summarised.

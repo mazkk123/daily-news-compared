@@ -8,27 +8,39 @@ on:
     paths: ['feed/live.mjs', 'feed/feeds.mjs', '.github/workflows/live.yml']
 permissions:
   contents: write
+# GitHub starts scheduled runs late, so each run keeps collecting for about five hours.
+# A scheduled run that arrives meanwhile waits, then takes over. A push or manual run replaces the current one.
 concurrency:
   group: live
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
-      - name: Collect headlines
+      - name: Collect headlines every 30 minutes
+        # The live branch holds one commit, replaced each time, so the history of main stays clean.
         run: |
-          mkdir -p "$RUNNER_TEMP/live"
-          node feed/feeds.mjs > "$RUNNER_TEMP/out.json"
-          node feed/live.mjs "$RUNNER_TEMP/out.json" > "$RUNNER_TEMP/live/live.json"
-      - name: Save to the live branch
-        # One commit, replaced each time, so the history of main stays clean.
-        run: |
-          cd "$RUNNER_TEMP/live"
-          git init -q -b live
-          git add live.json
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update live headlines'
-          git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live
+          collect() (
+            set -e
+            rm -rf "$RUNNER_TEMP/live" && mkdir -p "$RUNNER_TEMP/live"
+            timeout 300 node feed/feeds.mjs > "$RUNNER_TEMP/out.json"
+            node feed/live.mjs "$RUNNER_TEMP/out.json" > "$RUNNER_TEMP/live/live.json"
+            cd "$RUNNER_TEMP/live"
+            git init -q -b live
+            git add live.json
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Update live headlines'
+            timeout 60 git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" live
+          )
+          good=0
+          for n in $(seq 1 11); do
+            start=$SECONDS
+            # Run apart from any "if" or "||", which would switch off set -e inside collect.
+            set +e; collect; code=$?; set -e
+            if [ $code -eq 0 ]; then good=$((good+1)); echo "$(date -u +%H:%M) collected"; else echo "::warning::Collection $n failed, the last headlines stay up"; fi
+            if [ $n -lt 11 ]; then sleep $((1800 - SECONDS + start)); fi
+          done
+          [ $good -gt 0 ]
         env:
           GITHUB_TOKEN: ${{ github.token }}
