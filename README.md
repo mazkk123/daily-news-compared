@@ -15,16 +15,21 @@ Then open http://localhost:8000. Opening `index.html` directly won't load the ne
 ## How it stays up to date
 
 - **Daily edition:** Claude writes the ranked stories, summaries and comparisons each morning.
-- **Live headlines:** the `Live headlines` workflow collects new headlines about every 30 minutes and saves them to the `live` branch. It needs no keys. GitHub can run it late, and pauses it after 60 days without a commit.
+- **Live headlines:** the `Live headlines` workflow is scheduled every 30 minutes and saves headlines to the `live` branch. It needs no keys. GitHub often runs it hours late, and pauses it after 60 days without a commit.
 - **Refresh button:** loads the newest headlines and checks social trends on Bluesky, Mastodon and Hacker News. The page also checks every five minutes while it is open.
 
 Live headlines are not checked, ranked or summarised.
+
+## Photo scan
+
+The camera button reads the printed words in a photo and finds matching stories and live headlines. It runs in the browser with [Tesseract.js](https://github.com/naptha/tesseract.js), so the photo is never uploaded. A photo with no readable words finds nothing.
 
 ## What's here
 
 - `index.html`: the page
 - `data/`: one JSON file per daily edition, and `index.json`, which lists the dates
 - `.github/workflows/live.yml`: the live headline collector
+- `ocr/`: Tesseract.js and its English language data, which read text in photos (Apache 2.0 and MIT licences)
 - `feed/`: the Node scripts and files that build an edition
 
 ## Build an edition
