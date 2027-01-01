@@ -1,306 +1,326 @@
 [
 {
 "id": "ceasefire",
-"q": "Russia Ukraine New Year ceasefire begins prisoner swap",
-"m": "(ukrain|kyiv|zaporizh).*(ceasefire|truce|strike|attack|swap|prisoner|POW|respite)|(ceasefire|truce|attack|prisoner).*(ukrain|kyiv)",
-"s": "ukraine.*(attack|truce|ceasefire|strike)",
-"x": "pilot|renewable"
+"q": "Russia Ukraine New Year truce violations prisoner exchange",
+"m": "(ukrain|kyiv|russia|moscow).*(ceasefire|truce|prisoner|swap)|(ceasefire|truce).*(ukrain|kyiv|russia)",
+"s": "truce violations",
+"x": "cyber"
 },
 {
 "id": "cuba",
-"q": "Cuba president kneel empire Trump talks strikes",
-"m": "\\bcuba(?!.*(alzheimer|solidarity campaign|cobalt))|díaz-canel|diaz-canel",
+"q": "Raul Castro Cuba overcome Trump Castros leave",
+"m": "\\bcuban?\\b|\\bcastros?\\b",
 "s": "\\bcuba",
-"x": "EU\\b"
+"x": "alzheimer|communist control|anti-communist|supporters of cuban"
 },
 {
-"id": "cuba-dissent",
-"q": "Cuba detains dissenters crackdown after US strike",
-"m": "cuba.*(dissent|detain|crackdown|arrest)|(dissent|crackdown).*cuba"
+"id": "cubaprobe",
+"q": "Trump anti-communist law supporters Cuban government",
+"m": "anti-communist|communist control act|supporters of cuban|cuban? government.*(probe|supporters)",
+"s": "communist control|anti-communist|supporters of cuban"
 },
 {
-"id": "iranstrikes",
-"q": "Trump weighs new strikes on Iran oil price",
-"m": "iran.*(strike|assassinat|shooting trump|trump)|(strike|trump|oil).*\\biran",
+"id": "iran",
+"q": "Trump nothing imminent Iran strikes locked and loaded",
+"m": "\\biran(?!ian (film|history)).*(strike|imminent|attack|loaded|trump|talks|war)|(strike|trump).*\\biran",
 "s": "\\biran\\b",
-"x": "no immediate plan|cuba|iraq"
-},
-{
-"id": "yemen",
-"q": "Houthis Saudi airstrikes Yemen port city dead",
-"m": "houthi|saudi.*yemen|yemen.*saudi",
-"x": "riyadh|debris|kills 17|image of security"
-},
-{
-"id": "carsban",
-"q": "Trump signs law ban Chinese cars US",
-"m": "chinese (cars?|vehicles?|auto\\w*|EVs?).*|ban.*chinese.*(car|vehicle)"
-},
-{
-"id": "taiwan",
-"q": "Pentagon China military Taiwan report",
-"m": "taiwan|pentagon.*china",
-"s": "taiwan"
-},
-{
-"id": "sudan",
-"q": "Al Jazeera cameraman killed drone Sudan hotel",
-"m": "\\bsudan(?!.*south sudan)|cameraman.*killed",
-"x": "UAE|south sudan"
-},
-{
-"id": "mozambique",
-"q": "Mozambique bishop Christians beheaded",
-"m": "mozambi"
-},
-{
-"id": "nigeria",
-"q": "Nigeria Seyi Vibez police concert rampage",
-"m": "seyi vibez|nigeria.*(concert|crash|co-pilot|crush)",
-"x": "UAE|crash|co-pilot|plane"
-},
-{
-"id": "somalia",
-"q": "Trump ban money transfers Somalia",
-"m": "somali",
-"x": "airline|airborne|beyonc|shabab"
-},
-{
-"id": "leverkusen",
-"q": "Leverkusen collapse eighth body explosion resident investigated",
-"m": "leverkusen|german.*building collapse|building collapse.*german"
-},
-{
-"id": "turkey",
-"q": "Turkey S-400 removed Russian F-35",
-"m": "s-?400"
-},
-{
-"id": "snapchat",
-"q": "Snapchat $500m child safety settlement",
-"m": "\\bsnap(chat)?\\b.*(settle|\\$?500|pay|child)"
-},
-{
-"id": "meta",
-"q": "Meta AI chief apologises slur leaked audio",
-"m": "(meta|wang).*(slur|apolog|stupid|retard|supplant|r\\*+|leaked|private)",
-"s": "alexandr wang|meta a\\.?i\\.? (chief|boss)|private retreat"
-},
-{
-"id": "google",
-"q": "Google Gemini AI code stolen",
-"m": "(google|gemini).*(code|hack|stole|breach|intrusion)|(code|hack|stole).*(google|gemini)",
-"s": "google.*(code|gemini)",
-"x": "prankster"
-},
-{
-"id": "musk",
-"q": "Musk SpaceX Anthropic Claude cut off tainted data",
-"m": "(musk|spacex|tesla|grok).*(anthropic|claude)|(anthropic|claude).*(musk|spacex|tesla|grok)",
-"s": "(musk|spacex).*anthropic"
-},
-{
-"id": "storm",
-"q": "California storm Rose Parade postponed",
-"m": "rose parade|california.*(storm|flood)|storm.*california",
-"s": "rose parade"
-},
-{
-"id": "epstein",
-"q": "New Mexico Epstein Zorro Ranch report",
-"m": "epstein",
-"s": "epstein"
+"x": "stonehenge|film|revolution review|cuba"
 },
 {
 "id": "gaza",
-"q": "Gaza Israeli prisons Palestinians UNICEF",
-"m": "\\bgaza\\b|unicef",
-"s": "unicef|\\bgaza\\b"
+"q": "Israeli strikes Gaza New Year killed",
+"m": "(israel|strike).*\\bgaza\\b|\\bgaza\\b.*(kill|strike)|b.tselem",
+"s": "\\bgaza\\b|b.tselem|palestinians?",
+"x": "robots|in pictures"
+},
+{
+"id": "sudan",
+"q": "Sudan drone RSF Al Jazeera cameraman el-Fasher",
+"m": "\\bsudan(?!.*south sudan)|el-fasher",
+"s": "\\bsudan",
+"x": "south sudan"
 },
 {
 "id": "kashmir",
-"q": "Himalaya snow dead Kashmir avalanche",
-"m": "himalaya|kashmir.*(snow|avalanche)"
+"q": "Kashmir avalanche Gurez village dead",
+"m": "kashmir|avalanche",
+"s": "kashmir",
+"x": "alps|ski"
 },
 {
-"id": "korea",
-"q": "South Korea no foreign adoptions 2026",
-"m": "korea.*adopt|adopt.*korea"
+"id": "pakistan",
+"q": "Pakistan soldiers killed Baloch rebels attack army post",
+"m": "pakistan.*(soldier|killed|baloch|army)|baloch",
+"x": "kashmir|cashless"
 },
 {
-"id": "woolworths",
-"q": "Woolworths Australia cyber attack cost",
-"m": "woolworths"
+"id": "indonesia",
+"q": "Sulawesi flash floods dead missing",
+"m": "sulawesi|indonesia.*flood"
 },
 {
-"id": "climate",
-"q": "2026 global temperatures El Nino record",
-"m": "global temperature|(2026|el ni[nñ]o).*(hottest|warmest|record)|(hottest|warmest) year",
-"s": "global temperatures"
+"id": "turkeybus",
+"q": "Turkey tour bus crash Georgia killed",
+"m": "turk(ey|iye).*(bus|coach)|(bus|coach).*turk(ey|iye)"
+},
+{
+"id": "canada",
+"q": "Trump tariffs Canadian cars 35%",
+"m": "(tariff|trade war).*canad|canad.*tariff",
+"s": "tariffs on canadian"
+},
+{
+"id": "copper",
+"q": "Trump 15 percent tariff copper imports",
+"m": "copper.*(tariff|import)|tariff.*copper",
+"s": "copper"
+},
+{
+"id": "carsban",
+"q": "China opposes US ban on Chinese cars",
+"m": "chinese (cars?|vehicles?|autos)|ban.*chinese.*(car|vehicle)",
+"s": "chinese (cars|vehicle)"
+},
+{
+"id": "latornado",
+"q": "Los Angeles tornado Altadena storm power",
+"m": "tornado|(los angeles|california).*(storm|parade)|rose parade|storm.*(california|los angeles)",
+"s": "rose parade|altadena|tornado"
+},
+{
+"id": "roberts",
+"q": "Chief Justice Roberts year-end report mutual respect",
+"m": "(john|justice) roberts|roberts.*(report|respect|judge)",
+"s": "roberts"
+},
+{
+"id": "france",
+"q": "France ID passport website suspended data breach cyberattacks",
+"m": "(france|french|lecornu).*(cyber|hack|passport|breach|ID agency)"
+},
+{
+"id": "zaluzhny",
+"q": "Zelenskiy dismisses Zaluzhnyi ambassador Britain",
+"m": "zalu(zh|ž)n"
+},
+{
+"id": "hungary",
+"q": "Hungary man shoots dead Roma girl",
+"m": "hungar.*(roma|girl|sho)|roma girl"
+},
+{
+"id": "lng",
+"q": "EU ban Russian LNG takes effect",
+"m": "(russia|\\beu\\b).*\\blng\\b|\\blng\\b.*(ban|russia)",
+"s": "\\blng\\b"
+},
+{
+"id": "swissfire",
+"q": "Swiss ski resort fire anniversary Crans-Montana",
+"m": "(swiss|alps|crans).*(fire)|crans-montana"
+},
+{
+"id": "chinaai",
+"q": "China draft law AI strict controls extreme risks",
+"m": "china.*\\bAI\\b.*(law|control|risk)|chinese.*AI.*law"
+},
+{
+"id": "nigeria",
+"q": "Seyi Vibez surrenders police concert",
+"m": "seyi vibez|nigerian singer"
 },
 {
 "id": "ebola",
-"q": "Ebola DR Congo",
-"m": "ebola"
+"q": "Ebola DR Congo cases January 2027",
+"m": "\\bebola\\b"
 },
 {
-"id": "gucci",
-"q": "Kering CEO Gucci customers cows apologises",
-"m": "gucci|kering",
-"s": "gucci|kering"
+"id": "somalia",
+"q": "Somalia remittances ban Trump",
+"m": "somali(a|s|-).*(remit|money|ban|famine|hunger|deport)|(remit|money).*somali"
+},
+{
+"id": "mozambique",
+"q": "Mozambique Christians beheaded attack",
+"m": "mozambi"
+},
+{
+"id": "nurse",
+"q": "Ann Lawani nurse professor released ICE custody",
+"m": "lawani|(nurse|nursing).*(ICE|custody)",
+"s": "(nurse|nursing).*ICE"
+},
+{
+"id": "fireworks",
+"q": "world welcomes 2027 New Year fireworks",
+"m": "(fireworks|new year).*(2027|world|london|celebrat)",
+"x": "honours|cheltenham|message|address|murder|storm|cost of living|wales|birmingham|truce|ceasefire|pagan"
+},
+{
+"id": "energy",
+"q": "energy price cap rises 26% January bills",
+"m": "energy (price|bill|cap)|price cap|(gas|power) bills",
+"s": "energy price cap"
 },
 {
 "id": "stormeric",
-"q": "Storm Eric snow New Year cold health alert",
-"m": "storm eric|cold.health alert|(snow|ice).*(warning|scotland|wales|northern ireland)",
-"x": "kashmir|himalaya|ukrain"
-},
-{
-"id": "honours",
-"q": "New Year Honours 2027 Nick Park Shirley Ballas Lando Norris",
-"m": "new year.?s? honours|knighthood|\\bMBEs?\\b|\\bOBE\\b"
+"q": "Storm Eric snow New Year Day roads trains",
+"m": "storm eric|snow.*(wales|road|m40|warning|uk|england|scotland|west country|midlands)|(wales|weather warning).*snow|icy start",
+"s": "ice warnings"
 },
 {
 "id": "smoking",
-"q": "UK smoke-free generation law January 2027 smoking ban",
-"m": "smok(ing|e-free).*(ban|law|generation)|(ban|law).*smok"
+"q": "UK tobacco ban born after 2008 begins",
+"m": "(tobacco|smok|cigarette).*(ban|law|generation|under-18)|(ban|law).*(tobacco|smok|cigarette)",
+"s": "(cigarettes|tobacco).*(ban|under)|(ban|law).*(cigarettes|tobacco)"
 },
 {
-"id": "smallboats",
-"q": "UK French task force small boats remote",
-"m": "small boat|migrant (boat|crossing)|channel crossing"
+"id": "deposit",
+"q": "deposit return scheme 20p cans bottles January 2027",
+"m": "20p|deposit return|drinks charge"
 },
 {
-"id": "ambulance",
-"q": "NHS private ambulance 999 calls",
-"m": "ambulance.*(private|999)|private ambulance",
-"s": "private ambulance"
+"id": "burnham",
+"q": "Burnham New Year message cost of living",
+"m": "burnham.*(new year|cost of living|waste a day|2027)|PM reveals plans"
 },
 {
-"id": "lights",
-"q": "Britain electricity blackouts lights on rising costs",
-"m": "keep.*britain.*lights|(britain|uk|grid).*blackout|blackout.*(britain|uk)",
-"x": "ukrain|cuba"
+"id": "blackout",
+"q": "National grid crisis plan five-day blackouts",
+"m": "blackouts?.*(plan|grid|crisis)|(grid|crisis plan).*blackout",
+"x": "cuba|ukrain|iphone"
 },
 {
-"id": "reformbbc",
-"q": "Reform sell Channel 4 BBC",
-"m": "reform.*(channel 4|bbc)"
+"id": "obese",
+"q": "obese toddlers hospital care highest decade",
+"m": "obes.*(toddler|child|hospital)"
 },
 {
-"id": "nowak",
-"q": "Henry Nowak killer mother deportation challenge",
-"m": "nowak"
+"id": "wildcats",
+"q": "wildcats breed English countryside first time century",
+"m": "wildcats?",
+"s": "wildcats"
 },
 {
-"id": "towerblock",
-"q": "London tower block fire fifteen hospital",
-"m": "tower block.*fire|fire.*tower block"
+"id": "phones",
+"q": "BT phone boxes free calls",
+"m": "phone box"
 },
 {
-"id": "dulwich",
-"q": "son charged murder mother Dulwich",
-"m": "dulwich|son charged.*mother|murder of his mother"
+"id": "marybell",
+"q": "Mary Bell child killer dies",
+"m": "mary bell"
 },
 {
-"id": "channel4visas",
-"q": "mosques visas preachers extremism",
-"m": "mosques.*visa|visas.*preacher"
-},
-{
-"id": "warship",
-"q": "Royal Navy warship delay flooding sabotage",
-"m": "(warship|frigate|royal navy).*(delay|flood|sabotage)"
-},
-{
-"id": "hearttool",
-"q": "AI tool heart inflammation heart attack",
-"m": "heart inflammation|(AI|tool).*heart attack"
-},
-{
-"id": "dogs",
-"q": "South Yorkshire family sentenced 84 dogs",
-"m": "84 dogs"
-},
-{
-"id": "harbour",
-"q": "Bristol harbour revamp 1,600 homes",
-"m": "(harbour|western harbour|cumberland).*(homes|bristol)|1,600 (new )?homes"
-},
-{
-"id": "salford",
-"q": "Salford shooting attempted murder charged",
-"m": "salford.*(shoot|murder|charg)|shooting.*salford"
-},
-{
-"id": "wmtrain",
-"q": "West Midlands railway stations open",
-"m": "west midlands.*station|railway stations.*west midlands"
-},
-{
-"id": "forest",
-"q": "North East third National Forest £7.5 million",
-"m": "national forest.*north east|north east.*national forest|third national forest"
-},
-{
-"id": "coast",
-"q": "England coastal path rerouting erosion",
-"m": "coast(al)? path"
-},
-{
-"id": "aberdeen",
-"q": "Aberdeen Maternity Hospital heating",
-"m": "aberdeen maternity|maternity hospital.*heating"
-},
-{
-"id": "edinburghfire",
-"q": "Edinburgh house fire woman dies",
-"m": "edinburgh.*fire(?!works)|woman dies.*fire",
-"x": "fireworks|hogmanay"
-},
-{
-"id": "civilservant",
-"q": "civil servant Scottish Government sex discrimination tribunal win",
-"m": "civil servant.*(sex|discrimination|tribunal)"
+"id": "stonehenge",
+"q": "English Heritage Stonehenge visitors fall",
+"m": "stonehenge|english heritage"
 },
 {
 "id": "emptyhomes",
-"q": "Scotland empty homes housing",
-"m": "empty homes"
+"q": "councils empty properties seize housing",
+"m": "empty (propert|homes)"
 },
 {
-"id": "hospwales",
-"q": "Wales blood cancer patients isolate commode",
-"m": "blood cancer|commode"
+"id": "mog",
+"q": "mog off battles police high streets dispersal",
+"m": "\\bmog\\b|mog battles",
+"s": "\\bmog\\b"
 },
 {
-"id": "smokewales",
-"q": "Reform Wales Senedd job nepotism",
-"m": "nepotism|senedd (job|voting)"
+"id": "rigby",
+"q": "Lee Rigby killer accused prison officer attack",
+"m": "rigby"
 },
 {
-"id": "ebikewales",
-"q": "boys seriously injured e-bike car crash Wales",
-"m": "e-bike.*(boys|crash)|boys.*e-bike"
+"id": "slough",
+"q": "Slough triple stabbing murder arrests",
+"m": "slough|triple stabbing"
 },
 {
-"id": "nihomeless",
-"q": "Belfast eggs thrown homeless charity queue food",
-"m": "eggs.*(homeless|vulnerable|food)|homeless charity.*egg"
+"id": "eltham",
+"q": "Archie Cruxton Eltham murder charged teen",
+"m": "cruxton|eltham"
 },
 {
-"id": "fifani",
-"q": "Fifa Northern Ireland British passport 2006",
-"m": "fifa.*(british passport|\\bNI\\b|northern ireland)"
+"id": "ambulance",
+"q": "London Ambulance Service busiest year on record",
+"m": "london ambulance"
 },
 {
-"id": "passport",
-"q": "Irish passport office Northern Ireland files",
-"m": "irish passport"
+"id": "birmingham",
+"q": "Birmingham bins landlords battles 2027",
+"m": "birmingham.*(bins|landlord|hoarding)|bins.*birmingham",
+"x": "football"
 },
 {
-"id": "nifoster",
-"q": "Northern Ireland MBE couple fostered 80 children",
-"m": "fostered"
+"id": "m6",
+"q": "M6 toll price rise January 2027",
+"m": "\\bm6\\b.*(price|toll|hike)"
+},
+{
+"id": "york",
+"q": "Yorkshire Dales search woman 90 body found",
+"m": "yorkshire.*(body|missing)|body.*yorkshire"
+},
+{
+"id": "tourist",
+"q": "Yorkshire mayors visitor levy tourist tax",
+"m": "visitor levy|tourist tax"
+},
+{
+"id": "westcountry",
+"q": "snow West Country New Year Day Cheltenham abandoned",
+"m": "west country|cheltenham"
+},
+{
+"id": "mancs",
+"q": "Manchester family-of-five hotel New Year lost everything",
+"m": "manchester family"
+},
+{
+"id": "paisley",
+"q": "Paisley woman raped car park Hogmanay",
+"m": "paisley"
+},
+{
+"id": "munro",
+"q": "Hogmanay mountain rescue walkers Munro",
+"m": "munro|mountain rescue.*(hogmanay|walkers)"
+},
+{
+"id": "motorway",
+"q": "Scotland motorway closed New Year crash",
+"m": "(scots|scotland|m8|m9|m74|m80).*(motorway|crash)|motorway.*scot"
+},
+{
+"id": "waleshealth",
+"q": "Wales health board chief appointment criticised",
+"m": "health board chief|(betsi|health board).*(chief|appoint)"
+},
+{
+"id": "waleswater",
+"q": "Wales water pollution report ministers",
+"m": "water pollution.*(wales|welsh)|(wales|welsh).*(water pollution|sewage)"
+},
+{
+"id": "nitobacco",
+"q": "Northern Ireland tobacco ban vaping concerns",
+"m": "(northern ireland|\\bNI\\b).*(tobacco|smok)|(tobacco|smok).*(northern ireland|younger generation)"
+},
+{
+"id": "nicouncillor",
+"q": "councillor attack shopping centre Northern Ireland",
+"m": "councillor.*(attack|shopping)"
+},
+{
+"id": "oneill",
+"q": "Michelle O'Neill 2027 defining year New Year message",
+"m": "o.neill.*(2027|defining|new year)"
+},
+{
+"id": "antrim",
+"q": "Antrim Road crash north Belfast arrested",
+"m": "antrim road|belfast.*crash"
 }
 ]
