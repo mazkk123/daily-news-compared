@@ -1,762 +1,799 @@
 {
  "briefs": {
-  "uk": "Energy bills are up 26% from today, and Storm Eric is disrupting travel with snow. A lifelong ban on selling tobacco to under-18s has begun.",
-  "world": "The New Year truce in Ukraine is largely holding, though both sides claim violations. Trump expects the Castros to leave Cuba, and dozens have died in a Kashmir avalanche.",
-  "europe": "Ukraine and Russia accuse each other of breaking the truce. A tour bus crash in Turkey killed 23, and France has shut its ID website after a data breach.",
-  "us": "Trump has raised tariffs on Canadian cars and put a new one on copper. A tornado hit Los Angeles as a storm batters California.",
-  "mideast": "Trump says nothing is imminent against Iran, which says it is ready to respond. Israeli strikes killed at least 12 people in Gaza on New Year's Day.",
-  "asia": "Dozens are dead after an avalanche buried a village in Kashmir. China promises to respond to the US ban on its cars.",
-  "africa": "DR Congo's Ebola outbreak could become the deadliest ever. The US ban on sending money to Somalia is alarming families.",
-  "americas": "Trump says he expects the Castro family to leave Cuba. Raúl Castro says the country will overcome its obstacles."
+  "uk": "Burnham urged Trump not to strike Iran hours before the attack, and the UK has withdrawn its Tehran staff. Living costs could rise £1,100 this year, and ice warnings are in force.",
+  "world": "The US and Israel have launched major new strikes on Iran, and Iran has fired missiles back. Oil prices are rising. Israeli strikes killed 20 people in Gaza.",
+  "europe": "The New Year truce in Ukraine has ended, with each side blaming the other for violations. Storm Eric cut power to half a million French homes.",
+  "us": "Democrats are moving to limit Trump's war powers as he restarts strikes on Iran. A major storm has postponed the Rose Bowl for the first time.",
+  "mideast": "US and Israeli strikes hit cities across Iran, which fired missiles at Israel. The fate of Iran's supreme leader is unclear. Israeli strikes killed 20 people in Gaza.",
+  "asia": "Two avalanches in Kashmir have killed 72 people, and villagers say help was slow. China's draft AI law would let it destroy rogue systems.",
+  "africa": "A new Ebola centre has opened in DR Congo as the outbreak grows. Somalia is asking the US to drop its ban on sending money.",
+  "americas": "Cuba says the drones hit by the US were only for defence. Canada is pushing back against higher tariffs on its cars."
  },
  "stories": [
   {
-   "id": "ceasefire",
-   "title": "Ukraine truce largely holds as both sides claim violations",
-   "summary": "Ukraine says three people were killed on the first day of the 48-hour New Year truce. Russia also accuses Ukraine of breaking it. The two sides have swapped hundreds more prisoners.",
-   "why": "If it holds to the end, it could help the case for a longer pause.",
-   "region": "europe",
-   "area": "Ukraine",
-   "topic": "Conflict",
-   "importance": 91,
-   "compare": {
-    "agree": "Both sides report violations and prisoners have been exchanged.",
-    "differ": "The BBC and France 24 say the truce is largely holding. The Times leads on a child killed by a Russian drone, according to Ukraine. Meduza recalls a Ukrainian strike that killed 23 in a Russian city just before.",
-    "missing": "The claims come from each side, and tolls vary: a France 24 video says six civilians were killed."
-   },
-   "global": true
-  },
-  {
-   "id": "cuba",
-   "title": "Trump says he expects the Castros to leave Cuba",
-   "summary": "Former president Raúl Castro says Cuba will overcome its obstacles. Trump says all options remain open after the US strikes, and Cuba has called for respectful talks.",
-   "why": "Talk of removing the Castro family raises the stakes beyond the first strikes.",
-   "region": "americas",
-   "area": "Cuba",
-   "topic": "Conflict",
-   "importance": 92,
-   "compare": {
-    "agree": "Trump wants the Castros gone, and Cuba says it will not give in.",
-    "differ": "France 24 reports Cuba has placed anti-aircraft guns in Havana. UnHerd says Trump cannot keep his story straight. Novara says the US wanted Cuba to give up control of industries.",
-    "missing": "Trump says Cuban drones could target his Florida home. That is his claim."
-   },
-   "global": true
-  },
-  {
-   "id": "cubaprobe",
-   "title": "Trump uses 1950s anti-communist law against Cuba supporters",
-   "summary": "The US administration is investigating people who support the Cuban government, citing a 1954 law.",
-   "why": "It raises questions about free speech in the US.",
-   "region": "us",
-   "area": "",
-   "topic": "Politics",
-   "importance": 70,
-   "compare": {
-    "agree": "The law dates from the 1950s and is being used against supporters of Cuba.",
-    "differ": "AP calls the law controversial. Al Jazeera asks why it is being used now.",
-    "missing": ""
-   }
-  },
-  {
    "id": "iran",
-   "title": "Trump says 'nothing imminent' is planned against Iran",
-   "summary": "He was responding to reports that he was weighing new strikes. Iran says it is \"locked and loaded\" to respond, and will host foreign ministers from five countries for security talks.",
-   "why": "It eases fears of an immediate attack, but both sides are still trading threats.",
+   "title": "US and Israel launch major new strikes on Iran",
+   "summary": "Explosions were heard in Tehran, Mashhad and other cities. Trump says the strikes will go on for a long time. It comes a day after he said nothing was imminent.",
+   "why": "It restarts a wide war in the Middle East, with effects on lives, travel and prices.",
    "region": "mideast",
    "area": "Iran",
    "topic": "Conflict",
-   "importance": 87,
+   "importance": 98,
    "compare": {
-    "agree": "No strike is planned for now, according to Trump.",
-    "differ": "Rudaw reports a tanker attacked off Oman, and Euronews reports unexplained explosions in Iran. Middle East Eye leads on Iran's warning.",
-    "missing": "The cause of the reported explosions was not given in the headlines seen."
+    "agree": "The US and Israel acted together, and the strikes were large.",
+    "differ": "AP notes the war is unpopular. GB News leads on the use of the \"mother of all bombs\". Common Dreams quotes a senator calling renewed strikes illegal.",
+    "missing": "No death toll for Iran appeared in the headlines seen. Reports are changing quickly."
    },
    "global": true,
-   "drop": "Obama|Less Popular|assassination|Fetterman"
+   "drop": "Less Popular|Burnham|weighs"
+  },
+  {
+   "id": "iranretal",
+   "title": "Iran fires missiles at Israel after new strikes",
+   "summary": "Sirens sounded and explosions were heard in Jerusalem and Tel Aviv. Sky News says missiles were intercepted over Jerusalem.",
+   "why": "The fighting could spread across the region.",
+   "region": "mideast",
+   "area": "Israel",
+   "topic": "Conflict",
+   "importance": 91,
+   "compare": {
+    "agree": "Iran responded with missiles within hours.",
+    "differ": "The Daily Observer says about 30 ballistic missiles were fired. South Korea's Chosun Ilbo says US bases were also targets.",
+    "missing": "Damage and casualties were not clear from the headlines seen."
+   },
+   "global": true,
+   "drop": "press review"
+  },
+  {
+   "id": "iranleader",
+   "title": "Fate of Iran's supreme leader unclear after Israeli strike",
+   "summary": "Axios reports that Israel targeted Mojtaba Khamenei in a building that was flattened. Trump says there is a 50-50 or better chance he was killed. Iran had not confirmed it in the reports seen.",
+   "why": "Killing him would be a huge shock to Iran and could widen the war.",
+   "region": "mideast",
+   "area": "Iran",
+   "topic": "Conflict",
+   "importance": 90,
+   "compare": {
+    "agree": "Many outlets repeat the Axios report that he was a target.",
+    "differ": "The Intercept calls the attacks \"decapitation strikes\". Al Jazeera says other officials were targeted too.",
+    "missing": "Some posts and videos say he is dead. That was not confirmed when this was written."
+   },
+   "global": true,
+   "drop": "Miller"
+  },
+  {
+   "id": "congress",
+   "title": "Democrats move to curb Trump's war powers",
+   "summary": "Democrats take control of Congress within days and promise laws to end the Iran war. The Hill reports some will file impeachment articles on Sunday.",
+   "why": "Congress could try to limit what the president does next.",
+   "region": "us",
+   "area": "",
+   "topic": "Politics",
+   "importance": 78,
+   "compare": {
+    "agree": "Democrats oppose the strikes and want limits.",
+    "differ": "The Guardian quotes them calling the attack a political distraction. Middle East Eye doubts they will end Trump's wars.",
+    "missing": ""
+   },
+   "global": true,
+   "drop": "Cuba Attack"
+  },
+  {
+   "id": "oil",
+   "title": "Oil prices jump as Iran strikes begin again",
+   "summary": "Prices rose as the strikes looked likely, and Reuters reports more pressure on them since.",
+   "why": "Dearer oil can push up petrol, heating and food costs in the UK too.",
+   "region": "world",
+   "area": "Worldwide",
+   "topic": "Economy",
+   "importance": 80,
+   "compare": {
+    "agree": "Prices are rising because of the conflict.",
+    "differ": "Reports of the rise range from 4% to more than 6%, taken at different times.",
+    "missing": ""
+   },
+   "global": true,
+   "drop": "Musetti|press review"
+  },
+  {
+   "id": "iraq",
+   "title": "Strikes kill at least five from Iraqi armed group",
+   "summary": "The Popular Mobilisation Forces, an alliance of mostly Shia groups, says its sites were hit. Another report puts the toll at 10 or more.",
+   "why": "It suggests the fighting is reaching Iraq.",
+   "region": "mideast",
+   "area": "Iraq",
+   "topic": "Conflict",
+   "importance": 71,
+   "compare": {
+    "agree": "Members of the group were killed.",
+    "differ": "Reuters says at least five died, and Business Recorder says at least 10.",
+    "missing": "Who carried out the strikes was not clear from the headlines."
+   },
+   "drop": "Saddam"
   },
   {
    "id": "gaza",
-   "title": "Israeli strikes kill at least 12 in Gaza on New Year's Day",
-   "summary": "Palestinian officials and rescuers give tolls from 12 to 15, and some reports say children were among the dead. The BBC says attacks have been almost daily since Israel's new prime minister took office.",
-   "why": "The killing continues with no sign of a lasting truce.",
+   "title": "Israeli strikes kill 20 in Gaza on New Year's Day",
+   "summary": "Medics and witnesses say children and a medic were among the dead. Reuters calls it the highest daily toll since Gadi Eisenkot became Israel's prime minister.",
+   "why": "Attacks are getting deadlier, and the Iran war may draw attention away.",
    "region": "mideast",
    "area": "Gaza",
    "topic": "Conflict",
-   "importance": 82,
+   "importance": 86,
    "compare": {
-    "agree": "Israeli strikes killed people across Gaza.",
-    "differ": "The BBC reports 13 dead and Reuters 12. Al Jazeera and Middle East Eye report 15, including children.",
-    "missing": "The tolls come from Palestinian officials and rescuers. No Israeli comment appeared in the headlines seen."
+    "agree": "About 20 Palestinians were killed on New Year's Day.",
+    "differ": "Deutsche Welle says seven were from one family. Early reports gave lower tolls of 14 and 18.",
+    "missing": "Most headlines seen did not carry Israel's account."
    },
    "global": true,
-   "drop": "10-Year-Old|Christmas Eve"
+   "drop": "10-Year-Old|strikes Cuba"
   },
   {
-   "id": "kashmir",
-   "title": "Kashmir avalanche buries village, with dozens dead",
-   "summary": "The avalanche hit a remote village in Gurez, in Indian-administered Kashmir. Counts range from 30 to at least 65 dead. The Mirror reports a seven-year-old boy was found alive days later.",
-   "why": "Rescuers are still searching during the worst snowfall in decades.",
-   "region": "asia",
-   "area": "India",
-   "topic": "Disaster",
-   "importance": 84,
-   "compare": {
-    "agree": "A whole village was buried and many people are dead.",
-    "differ": "Reuters reports at least 65 dead. The BBC says more than 40, with dozens missing. Anadolu reports 30.",
-    "missing": "The toll is changing as the search goes on."
-   },
-   "global": true
-  },
-  {
-   "id": "pakistan",
-   "title": "Pakistan says 23 soldiers killed in two clashes",
-   "summary": "The army says 45 fighters also died. Baloch rebels attacked an army post in one of the clashes.",
-   "why": "Violence in the border provinces is getting worse.",
-   "region": "asia",
-   "area": "Pakistan",
+   "id": "lebanon",
+   "title": "UN peacekeepers begin leaving Lebanon",
+   "summary": "Their mandate has ended. The UN secretary-general is calling on Israel to withdraw its forces from Lebanon.",
+   "why": "They have helped watch the border with Israel for decades.",
+   "region": "mideast",
+   "area": "Lebanon",
    "topic": "Conflict",
-   "importance": 66,
+   "importance": 68,
    "compare": {
-    "agree": "Dozens were killed in two separate clashes.",
-    "differ": "DW leads on Baloch rebels. The Week also names the Pakistani Taliban.",
-    "missing": "The figures come from Pakistan's military."
-   }
-  },
-  {
-   "id": "indonesia",
-   "title": "Flash floods kill at least four on Indonesian island",
-   "summary": "About 13 people are missing after floods swept through villages in Central Sulawesi.",
-   "why": "Search teams are still looking for survivors.",
-   "region": "asia",
-   "area": "Indonesia",
-   "topic": "Disaster",
-   "importance": 57,
-   "compare": {
-    "agree": "At least four people have died.",
-    "differ": "Anadolu reports five dead and 12 missing.",
+    "agree": "The force has begun to withdraw.",
+    "differ": "TRT World highlights UN reports of Israeli violations. Middle East Eye expects a turbulent year.",
     "missing": ""
    }
   },
   {
+   "id": "ceasefire",
+   "title": "Ukraine truce ends with both sides claiming violations",
+   "summary": "Ukraine says Russian attacks killed six people during the New Year truce. Missile alerts returned to Kyiv as it ended.",
+   "why": "Hopes that it would lead to a longer pause have faded.",
+   "region": "europe",
+   "area": "Ukraine",
+   "topic": "Conflict",
+   "importance": 88,
+   "compare": {
+    "agree": "Each side accuses the other of thousands of violations.",
+    "differ": "CNN and the BBC said the truce was largely holding. Al Jazeera's coverage says attacks before and after it gave Ukrainians no rest.",
+    "missing": "The claims come from each side."
+   },
+   "global": true,
+   "drop": "Ahead of New Year"
+  },
+  {
+   "id": "cuba",
+   "title": "Cuba says bombed drones were only for defence",
+   "summary": "The head of the military site says it held up to 30 aerial and 50 naval drones. Sky News reports US intelligence did not see an imminent threat.",
+   "why": "It raises doubts about the reason given for the US strikes.",
+   "region": "americas",
+   "area": "Cuba",
+   "topic": "Conflict",
+   "importance": 83,
+   "compare": {
+    "agree": "Cuba and several reports question how big the threat was.",
+    "differ": "Spiked calls \"liberating\" Cuba folly. The Financial Times says US spy chiefs have set out details of a Cuban drone programme.",
+    "missing": "AP reports that Cuba released an activist but put him under house arrest."
+   },
+   "global": true
+  },
+  {
+   "id": "redscare",
+   "title": "Outcry as Trump turns to 1950s anti-communist law",
+   "summary": "His administration is investigating supporters of the Cuban government. Reports say the Democratic Socialists of America could be a target.",
+   "why": "Critics fear it will be used to punish political views.",
+   "region": "us",
+   "area": "",
+   "topic": "Politics",
+   "importance": 69,
+   "compare": {
+    "agree": "The old law is being revived after the Cuba strikes.",
+    "differ": "The Independent and Common Dreams link it to criticism of the strikes. The Intercept says past attempts like this have failed in court.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "kashmir",
+   "title": "Kashmir avalanches kill 72 as villagers criticise slow help",
+   "summary": "Local people say they dug for survivors alone for days because roads and phones were down. Ten people are still missing.",
+   "why": "It raises questions about how fast help reaches remote areas.",
+   "region": "asia",
+   "area": "India",
+   "topic": "Disaster",
+   "importance": 80,
+   "compare": {
+    "agree": "Reports now agree that 72 people died.",
+    "differ": "Middle East Eye blames Indian authorities for leaving villagers stranded. The Guardian points to deep snow slowing rescuers.",
+    "missing": ""
+   },
+   "global": true
+  },
+  {
    "id": "chinaai",
-   "title": "China drafts law to control extreme AI risks",
-   "summary": "The draft calls for strict controls on artificial intelligence, AP reports.",
+   "title": "China's draft AI law would allow rogue systems to be destroyed",
+   "summary": "The draft also says people must stay in control of AI at all times.",
    "why": "China is a leading AI developer, so its rules could influence others.",
    "region": "asia",
    "area": "China",
    "topic": "Technology",
-   "importance": 63,
+   "importance": 62,
    "compare": {
-    "agree": "",
-    "differ": "Most of the coverage found repeats one AP story.",
+    "agree": "The draft sets strict controls on extreme risks.",
+    "differ": "AP stresses control of risks. The Telegraph leads on destroying AI that goes rogue.",
     "missing": "The law is a draft and could change."
    }
   },
   {
-   "id": "turkeybus",
-   "title": "New Year tour bus crash in Turkey kills 23",
-   "summary": "The bus was heading for Georgia when it fell about 50m down a slope in eastern Turkey. At least 25 people were hurt.",
-   "why": "It is one of the deadliest crashes of the holiday period.",
-   "region": "europe",
-   "area": "Turkey",
-   "topic": "Disaster",
-   "importance": 64,
+   "id": "uighur",
+   "title": "China puts Mandarin first in Xinjiang's new language rules",
+   "summary": "Al Jazeera looks at what the change means for the Uighur language.",
+   "why": "Uighurs are a mostly Muslim minority, and language is central to their culture.",
+   "region": "asia",
+   "area": "China",
+   "topic": "Human rights",
+   "importance": 60,
    "compare": {
-    "agree": "Twenty-three people died.",
+    "agree": "Mandarin now comes before Uighur.",
+    "differ": "Il Politico Web calls it a war on a mother tongue.",
+    "missing": "China's reasons were not in the headlines seen."
+   }
+  },
+  {
+   "id": "myanmar",
+   "title": "K-pop star Rain faces backlash over Myanmar concert",
+   "summary": "He denies that the New Year show's organiser has ties to the military.",
+   "why": "Many foreign stars have stayed away since the army seized power in 2021.",
+   "region": "asia",
+   "area": "Myanmar",
+   "topic": "Society",
+   "importance": 38,
+   "compare": {
+    "agree": "The show caused controversy.",
     "differ": "",
-    "missing": "The cause was not given in the headlines seen."
+    "missing": ""
    }
   },
   {
-   "id": "hungary",
-   "title": "Man arrested after nine-year-old Roma girl shot dead in Hungary",
-   "summary": "Police are looking into reports that he had made racist threats.",
-   "why": "Roma groups say it shows the danger their communities face.",
+   "id": "leverkusen",
+   "title": "Man charged with eight murders over German house collapse",
+   "summary": "The charges follow the collapse of a building in Leverkusen.",
+   "why": "",
    "region": "europe",
-   "area": "Hungary",
-   "topic": "Crime",
-   "importance": 65,
+   "area": "Germany",
+   "topic": "Courts",
+   "importance": 52,
    "compare": {
-    "agree": "A nine-year-old girl was killed and a man has been arrested.",
-    "differ": "The European Roma Rights Centre calls it a suspected racist attack. AP refers to alleged racist threats.",
-    "missing": "The motive has not been confirmed."
+    "agree": "He faces eight counts of murder.",
+    "differ": "",
+    "missing": "The cause was not given in the headlines seen. The case has not been tried."
    }
   },
   {
-   "id": "france",
-   "title": "France shuts ID and passport website after data breach",
-   "summary": "Online services are due to stay closed until Monday. The prime minister says France faces an unprecedented wave of cyberattacks helped by AI.",
-   "why": "People cannot apply for key documents online, and personal data may be exposed.",
+   "id": "franceeric",
+   "title": "Storm Eric cuts power to half a million French homes",
+   "summary": "Trains and other travel were also disrupted.",
+   "why": "It is the same storm that brought snow and ice to the UK.",
    "region": "europe",
    "area": "France",
-   "topic": "Technology",
-   "importance": 64,
+   "topic": "Weather",
+   "importance": 60,
    "compare": {
-    "agree": "The ID service is offline because of a breach.",
-    "differ": "CyberSecurityNews says tax websites were also closed.",
-    "missing": "CEO Economy reports a claim that 120 million licence records were taken. It is not confirmed."
-   }
-  },
-  {
-   "id": "lng",
-   "title": "EU ban on Russian liquefied gas takes effect",
-   "summary": "Russia loses its biggest market for the fuel, the Kyiv Independent says.",
-   "why": "It cuts a source of money for Russia and could change gas prices.",
-   "region": "europe",
-   "area": "European Union",
-   "topic": "Energy",
-   "importance": 73,
-   "compare": {
-    "agree": "The ban ends a major trade.",
-    "differ": "Euronews calls it a historic break. Anadolu stresses the effect on world gas routes.",
+    "agree": "More than 500,000 homes lost power.",
+    "differ": "Bloomberg and Le Monde give a figure of 550,000.",
     "missing": ""
    },
-   "global": true
+   "drop": "cyberattack"
   },
   {
-   "id": "zaluzhny",
-   "title": "Ukraine's ambassador to Britain dismissed",
-   "summary": "President Zelensky has removed Valerii Zaluzhnyi, who once led Ukraine's army.",
-   "why": "He is a well-known figure at home and a link to a key ally.",
+   "id": "predator",
+   "title": "Greek ministers barred from giving evidence in spyware trial",
+   "summary": "The government has stopped them from testifying about Predator phone spying. One report says it cites national security.",
+   "why": "Critics have long demanded answers about who was spied on.",
    "region": "europe",
-   "area": "Ukraine",
-   "topic": "Politics",
-   "importance": 50,
+   "area": "Greece",
+   "topic": "Courts",
+   "importance": 48,
    "compare": {
-    "agree": "He has formally left the post.",
+    "agree": "Ministers will not be able to testify.",
     "differ": "",
-    "missing": "Why he was dismissed was not clear from the headlines."
+    "missing": ""
+   },
+   "drop": "predator class"
+  },
+  {
+   "id": "rosebowl",
+   "title": "Storm postpones Rose Bowl game for first time ever",
+   "summary": "Southern California faces flooding, evacuations and power cuts after tornadoes hit Los Angeles.",
+   "why": "The New Year's Day game has run for more than 100 years.",
+   "region": "us",
+   "area": "California",
+   "topic": "Weather",
+   "importance": 68,
+   "compare": {
+    "agree": "The game and the parade were both put off.",
+    "differ": "AP also reports blizzard conditions in the mountains.",
+    "missing": ""
    }
   },
   {
-   "id": "swissfire",
-   "title": "Swiss resort marks a year since deadly bar fire",
-   "summary": "Mourners gathered in Crans-Montana, where 41 people died during New Year celebrations last year.",
-   "why": "Many survivors are still being treated.",
-   "region": "europe",
-   "area": "Switzerland",
-   "topic": "Society",
-   "importance": 47,
+   "id": "nyctruck",
+   "title": "Truck explosion in New York injures eight",
+   "summary": "Officials say the blast in the East Village appears to be an accident. Police say a man was cooking inside the truck, according to the Independent.",
+   "why": "",
+   "region": "us",
+   "area": "New York",
+   "topic": "Local",
+   "importance": 42,
    "compare": {
-    "agree": "Forty-one people were killed.",
-    "differ": "The Telegraph and Reuters focus on survivors' injuries.",
+    "agree": "Eight people were hurt and it was not an attack.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "florida",
+   "title": "JetBlue plane lands without nose wheel in Florida",
+   "summary": "Passengers left by slides at Fort Lauderdale airport, and several were hurt.",
+   "why": "The airport closed for a time, and one runway has since reopened.",
+   "region": "us",
+   "area": "Florida",
+   "topic": "Travel",
+   "importance": 46,
+   "compare": {
+    "agree": "The front landing gear failed.",
+    "differ": "AP says the same plane had a similar landing in Los Angeles in 2005. GB News describes it as a crash.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "texas",
+   "title": "New Year gunfire in Texas kills one and hurts others",
+   "summary": "People fired into the air to celebrate, and falling bullets hit several children.",
+   "why": "",
+   "region": "us",
+   "area": "Texas",
+   "topic": "Crime",
+   "importance": 45,
+   "compare": {
+    "agree": "One person died.",
+    "differ": "The BBC says eight were hurt. Fox 4 says at least 10 people were struck.",
     "missing": ""
    }
   },
   {
    "id": "canada",
-   "title": "Trump raises tariffs on Canadian cars to 35%",
-   "summary": "The rate on cars and parts was 25%. Experts say the change could disrupt the North American car industry.",
-   "why": "It restarts a trade fight between two close partners.",
-   "region": "us",
-   "area": "",
+   "title": "Canada pushes back against Trump's car tariffs",
+   "summary": "The tax on Canadian cars and parts is rising from 25% to 35%.",
+   "why": "It could raise car prices and threaten jobs on both sides of the border.",
+   "region": "americas",
+   "area": "Canada",
    "topic": "Trade",
-   "importance": 77,
+   "importance": 70,
    "compare": {
-    "agree": "The tariff rises from 25% to 35%.",
-    "differ": "Common Dreams calls the trade war foolish. The Independent calls the move protectionist.",
-    "missing": "Canada's response was not in the headlines seen."
+    "agree": "The higher rate worsens a trade dispute.",
+    "differ": "AP calls the move protectionist. Common Dreams calls it a foolish trade war.",
+    "missing": ""
    },
    "global": true,
    "drop": "China extends"
   },
   {
-   "id": "copper",
-   "title": "US puts 15% tariff on refined copper",
-   "summary": "Trump announced the tax on New Year's Eve.",
-   "why": "Copper is used in wiring, homes and electronics, so costs could rise.",
+   "id": "anthropic",
+   "title": "AI firm Anthropic apologises for sharing user data",
+   "summary": "It says it unintentionally sent Claude users' chat and location data to another company. Axios reports that more tracking tools have been found.",
+   "why": "Many people share private details with AI chatbots.",
    "region": "us",
    "area": "",
-   "topic": "Trade",
-   "importance": 62,
+   "topic": "Technology",
+   "importance": 60,
    "compare": {
-    "agree": "The tariff is 15% and covers refined copper.",
-    "differ": "Reuters says shares in copper miners rose. The Independent quotes the words \"New Year's Eve ambush\".",
-    "missing": ""
-   }
-  },
-  {
-   "id": "carsban",
-   "title": "China promises to hit back over US car ban",
-   "summary": "Beijing says it will take countermeasures after Trump signed a law banning Chinese cars until at least 2042.",
-   "why": "The dispute could spread to other goods.",
-   "region": "asia",
-   "area": "China",
-   "topic": "Trade",
-   "importance": 71,
-   "compare": {
-    "agree": "China opposes the ban and plans a response.",
-    "differ": "US coverage stresses security and a win for American car makers. China's CGTN gives Beijing's objections.",
-    "missing": "China has not said what it will do, in the headlines seen."
-   },
-   "global": true
-  },
-  {
-   "id": "latornado",
-   "title": "Tornado hits Los Angeles as storm batters California",
-   "summary": "It damaged homes in Altadena and overturned a trailer on New Year's Eve. Thousands of people lost power, and more heavy rain and flooding are expected.",
-   "why": "The storm is breaking records and has been called deadly.",
-   "region": "us",
-   "area": "California",
-   "topic": "Weather",
-   "importance": 72,
-   "compare": {
-    "agree": "A tornado touched down and flooding is a risk.",
-    "differ": "The Independent links the storm to El Niño. Other outlets lead on the postponed Rose Parade.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "roberts",
-   "title": "US chief justice calls for respect between branches of government",
-   "summary": "John Roberts used his yearly report to ask the president, Congress and courts to respect each other.",
-   "why": "It comes at a time of open conflict over court rulings.",
-   "region": "us",
-   "area": "",
-   "topic": "Politics",
-   "importance": 49,
-   "compare": {
-    "agree": "He asked for mutual respect.",
-    "differ": "CNN and International Business Times say he made his point through a story about President Truman, without naming Trump.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "nurse",
-   "title": "Nurse freed after three months in US immigration custody",
-   "summary": "A judge ordered the release of Ann Lawani, a nursing professor from California.",
-   "why": "Her case has become a symbol of the wider crackdown.",
-   "region": "us",
-   "area": "California",
-   "topic": "Immigration",
-   "importance": 45,
-   "compare": {
-    "agree": "A judge ordered her release.",
-    "differ": "Common Dreams quotes the view that she should never have been detained.",
-    "missing": "The government's reasons were not in the headlines seen."
+    "agree": "The company admits the data was shared.",
+    "differ": "The company calls it unintentional. Axios calls it a growing scandal.",
+    "missing": "This page is written with Claude, which Anthropic makes."
    }
   },
   {
    "id": "sudan",
-   "title": "Report says Ukraine helped Sudan's RSF capture el-Fasher",
-   "summary": "Middle East Eye and Ahram Online cite the report, which Ahram credits to the Wall Street Journal. Tributes continue for an Al Jazeera cameraman killed by a drone.",
-   "why": "It would draw another foreign country into Sudan's war.",
+   "title": "Report says Ukrainian forces ended up helping Sudan's rebels",
+   "summary": "The Wall Street Journal says they went to Sudan to fight Russia's Wagner group. It says they then helped the RSF capture el-Fasher.",
+   "why": "The RSF is accused of a massacre there.",
    "region": "africa",
    "area": "Sudan",
    "topic": "Conflict",
-   "importance": 74,
+   "importance": 70,
    "compare": {
-    "agree": "The cameraman was killed at a hotel in eastern Sudan.",
-    "differ": "Common Dreams carries accusations that the RSF killed him on purpose.",
-    "missing": "The claim about Ukraine rests on one report. No reply from Ukraine appeared in the headlines seen."
-   },
-   "global": true
+    "agree": "Other outlets repeat the Wall Street Journal report.",
+    "differ": "Middle East Eye calls the RSF genocidal. Democracy Now! highlights a UN warning of a wider war with Ethiopia.",
+    "missing": "No reply from Ukraine appeared in the headlines seen."
+   }
   },
   {
    "id": "ebola",
-   "title": "DR Congo's Ebola outbreak could become deadliest ever",
-   "summary": "The Independent warns it could pass all earlier outbreaks this year. Cases have topped 14,000. A one-month pause in fighting has been agreed to help health workers.",
-   "why": "More than 7,000 people have already died.",
+   "title": "New Ebola centre opens as DR Congo outbreak grows",
+   "summary": "A third treatment centre has opened in Beni. The UN has described the outbreak as growing exponentially.",
+   "why": "More than 7,000 people have died, and it could become the deadliest outbreak ever.",
    "region": "africa",
    "area": "DR Congo",
    "topic": "Health",
-   "importance": 85,
+   "importance": 83,
    "compare": {
-    "agree": "The outbreak is very large and still growing.",
-    "differ": "The Voice of Africa says the pause offers a lifeline.",
+    "agree": "The outbreak is very serious and still growing.",
+    "differ": "China's Xinhua leads on the new centre, while the Independent focuses on the danger.",
     "missing": ""
    },
    "global": true,
-   "drop": "Rigby"
+   "drop": "strikes Cuba"
   },
   {
    "id": "somalia",
-   "title": "US ban on money transfers to Somalia alarms families",
-   "summary": "Trump's order stops people sending money from the US, citing terrorism. Officials warn of a devastating effect.",
-   "why": "Many Somali families rely on money from relatives abroad.",
+   "title": "Somalia asks US to drop ban on sending money",
+   "summary": "It warns of a humanitarian crisis if families cannot receive money from relatives.",
+   "why": "Many households depend on the payments for food and school.",
    "region": "africa",
    "area": "Somalia",
    "topic": "Politics",
-   "importance": 69,
+   "importance": 67,
    "compare": {
-    "agree": "The ban threatens a vital lifeline.",
-    "differ": "Axios says it goes further than US limits on North Korea. Truthout and Democracy Now! link it to a court ruling on deportations.",
-    "missing": ""
+    "agree": "The ban threatens a lifeline.",
+    "differ": "Axios says it goes further than US limits on North Korea.",
+    "missing": "The US cites terrorism as its reason, according to yesterday's reports."
    }
   },
   {
-   "id": "mozambique",
-   "title": "Churches condemn beheading of 34 Catholics in Mozambique",
-   "summary": "The New York Times says Islamic State militants carried out the killings. South Africa has also condemned them.",
-   "why": "Violence in the north is spreading fear among civilians.",
+   "id": "sundowns",
+   "title": "South African club's Brazilian striker dies at 24",
+   "summary": "Arthur Sales of Mamelodi Sundowns suffered a head injury in a training collision last month.",
+   "why": "It may renew debate about head injuries in football.",
    "region": "africa",
-   "area": "Mozambique",
-   "topic": "Conflict",
-   "importance": 68,
+   "area": "South Africa",
+   "topic": "Sport",
+   "importance": 40,
    "compare": {
-    "agree": "More than 30 worshippers were killed.",
-    "differ": "The Independent first reported gunmen opening fire, while other outlets report beheadings.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "nigeria",
-   "title": "Nigerian singer hands himself in after concert deaths",
-   "summary": "Seyi Vibez went to police after three people died when he did not appear at his Lagos show.",
-   "why": "It adds to calls for safer events in Nigeria.",
-   "region": "africa",
-   "area": "Nigeria",
-   "topic": "Crime",
-   "importance": 42,
-   "compare": {
-    "agree": "He surrendered to police.",
+    "agree": "He died after a training injury.",
     "differ": "",
-    "missing": "It is not clear from the headlines whether he has been charged."
+    "missing": ""
    }
   },
   {
-   "id": "fireworks",
-   "title": "World welcomes 2027 with fireworks and drone shows",
-   "summary": "Crowds celebrated from Asia to the Americas. London set off 12,000 fireworks.",
-   "why": "",
-   "region": "world",
-   "area": "Worldwide",
-   "topic": "Society",
-   "importance": 35,
+   "id": "safrica",
+   "title": "South Africans turn to drones to fight crime",
+   "summary": "Private security firms are flying them to watch for crime.",
+   "why": "South Africa has one of the world's highest crime rates.",
+   "region": "africa",
+   "area": "South Africa",
+   "topic": "Crime",
+   "importance": 36,
    "compare": {
     "agree": "",
-    "differ": "",
+    "differ": "Only the BBC and WION were found covering this.",
     "missing": ""
-   },
-   "global": true,
-   "drop": "murder|honours|venture"
-  },
-  {
-   "id": "energy",
-   "title": "Energy bills rise as price cap jumps 26%",
-   "summary": "The new cap adds about £443 a year to a typical bill in England, Scotland and Wales. It covers people on variable tariffs.",
-   "why": "Millions of homes will pay more in the coldest months.",
-   "region": "uk",
-   "area": "UK-wide",
-   "topic": "Cost of living",
-   "importance": 92,
-   "compare": {
-    "agree": "The cap has risen by 26%.",
-    "differ": "The Guardian says it may fall only 1% in April because of grid upgrades. The Telegraph blames wind farm costs. GB News says many people cannot cut back further.",
-    "missing": "Northern Ireland has its own system."
-   }
-  },
-  {
-   "id": "stormeric",
-   "title": "Storm Eric brings snow, road closures and train cancellations",
-   "summary": "Snow has fallen in south Wales, the Midlands and the west of England. Cheltenham races were called off, and Northern Ireland has an ice warning.",
-   "why": "Travel could stay difficult, so check before setting out.",
-   "region": "uk",
-   "area": "UK-wide",
-   "topic": "Weather",
-   "importance": 80,
-   "compare": {
-    "agree": "Snow and wind are disrupting travel.",
-    "differ": "GB News highlights one council telling people to eat curry to stay warm. Nation.Cymru reports up to 10cm on high ground in Wales.",
-    "missing": ""
-   },
-   "drop": "France|Hogmanay"
-  },
-  {
-   "id": "smoking",
-   "title": "Lifelong tobacco sales ban begins for under-18s",
-   "summary": "Nobody born on or after 1 January 2009 can ever be legally sold tobacco in the UK. Reuters says Britain is the first in Europe to do this.",
-   "why": "It aims to create a generation that never smokes.",
-   "region": "uk",
-   "area": "UK-wide",
-   "topic": "Health",
-   "importance": 80,
-   "compare": {
-    "agree": "The ban applies to anyone born after 2008.",
-    "differ": "AP calls the law groundbreaking. BBC Northern Ireland says worries about vaping remain.",
-    "missing": "The law bans sales. Smoking itself is not a crime."
    }
   },
   {
    "id": "burnham",
-   "title": "Burnham promises more cost of living help in 2027",
-   "summary": "The prime minister used his New Year message to promise a year of action as energy bills rise.",
-   "why": "People will judge the government on whether life gets more affordable.",
+   "title": "Burnham urged Trump to find alternative to Iran strikes",
+   "summary": "Downing Street says the prime minister spoke to Trump before the attack. The BBC has been told British bases were not used.",
+   "why": "It puts the UK at odds with its closest ally.",
    "region": "uk",
    "area": "UK-wide",
    "topic": "Politics",
-   "importance": 68,
+   "importance": 86,
    "compare": {
-    "agree": "The cost of living is at the centre of his plans.",
-    "differ": "UnHerd thinks an early election is likely. Middle East Eye asks if his popularity can last.",
+    "agree": "Burnham pressed Trump to consider other options.",
+    "differ": "The Independent stresses that the call came only hours before the strikes.",
     "missing": ""
-   }
+   },
+   "global": true
   },
   {
-   "id": "obese",
-   "title": "Record numbers of obese toddlers treated in hospital",
-   "summary": "More than 1,000 toddlers received hospital care in a year in England. The Sun says some were as young as one.",
-   "why": "Being obese very young can lead to lifelong health problems.",
+   "id": "ukstaff",
+   "title": "UK pulls staff from Iran and warns against Middle East travel",
+   "summary": "Embassy staff in Tehran were withdrawn before the strikes. Britain now advises against travel to several Middle Eastern countries.",
+   "why": "Anyone with a trip booked should check the Foreign Office advice.",
    "region": "uk",
-   "area": "England-wide",
-   "topic": "Health",
-   "importance": 66,
+   "area": "UK-wide",
+   "topic": "Travel",
+   "importance": 84,
    "compare": {
-    "agree": "The figure is the highest for about ten years.",
+    "agree": "Staff have been withdrawn for now because of the danger.",
     "differ": "",
-    "missing": ""
+    "missing": "The headlines seen do not list every country affected."
    }
   },
   {
-   "id": "deposit",
-   "title": "20p deposit on drinks bottles and cans due in October",
-   "summary": "Shoppers will pay 20p extra and get it back when they return the empty container. The scheme starts on 1 October.",
-   "why": "It changes how everyone buys and recycles drinks.",
+   "id": "stormeric",
+   "title": "Ice warnings in force as temperatures could hit -10C",
+   "summary": "Storm Eric left cars stuck in snow and trains cancelled. Northern Ireland and the Yorkshire coast also have weather warnings.",
+   "why": "Roads and pavements may be dangerous this morning.",
    "region": "uk",
    "area": "UK-wide",
-   "topic": "Environment",
-   "importance": 58,
+   "topic": "Weather",
+   "importance": 78,
    "compare": {
-    "agree": "The deposit is 20p.",
-    "differ": "GB News and the Independent present it as an extra charge or tax. Metro reports critics calling it a \"racket\".",
-    "missing": "Some headlines leave out that the money is refundable."
-   }
+    "agree": "Snow and ice are disrupting travel.",
+    "differ": "The Independent reported possible winds of 80mph. GB News highlighted a council telling people to eat curry to stay warm.",
+    "missing": ""
+   },
+   "drop": "France"
   },
   {
-   "id": "phones",
-   "title": "BT makes calls from phone boxes free",
-   "summary": "Calls to UK mobiles and landlines will be free at around 9,000 to 10,000 boxes.",
-   "why": "It helps people with no phone, credit or signal.",
+   "id": "living",
+   "title": "Cost of living to rise by £1,100 this year",
+   "summary": "The Times and the Independent say energy and food bills will drive the rise. The energy price cap went up 26% on Friday.",
+   "why": "It will squeeze household budgets and put pressure on the government.",
    "region": "uk",
    "area": "UK-wide",
-   "topic": "Society",
-   "importance": 45,
+   "topic": "Cost of living",
+   "importance": 88,
    "compare": {
-    "agree": "Calls are free across the UK.",
-    "differ": "Most outlets say 10,000 boxes, while Skint Dad says 9,000.",
-    "missing": ""
+    "agree": "Bills are rising and quick relief is unlikely.",
+    "differ": "The BBC notes 20 million homes will get a £100 payment. The Guardian says the cap may fall only 1% in April.",
+    "missing": "The estimate came before any effect from the new Iran strikes was known."
    }
   },
   {
-   "id": "blackout",
-   "title": "Grid crisis plan covers blackouts of up to five days",
-   "summary": "The Telegraph reports on plans for a severe failure of the power network.",
-   "why": "Knowing the plan could help homes and hospitals prepare.",
+   "id": "energyfirms",
+   "title": "Government prepares for energy companies to collapse",
+   "summary": "The Telegraph reports on planning in Whitehall for supplier failures.",
+   "why": "If a supplier fails, customers are normally moved to another one.",
    "region": "uk",
    "area": "UK-wide",
    "topic": "Energy",
-   "importance": 52,
+   "importance": 60,
    "compare": {
     "agree": "",
     "differ": "Only the Telegraph was found covering this.",
-    "missing": "It is a plan for the worst case, not a forecast."
-   },
-   "drop": "US states|10-year"
+    "missing": ""
+   }
   },
   {
-   "id": "mog",
-   "title": "Police warn about viral 'mog battles' on high streets",
-   "summary": "The social media craze has young people facing off in town centres. Police have told them not to bring hammers.",
-   "why": "Shops and residents are worried about safety.",
+   "id": "smoking",
+   "title": "Lifelong tobacco sales ban now in force",
+   "summary": "Anyone born after 2008 can never legally be sold cigarettes or tobacco in the UK.",
+   "why": "Britain is the first country in Europe to do this.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Health",
+   "importance": 66,
+   "compare": {
+    "agree": "The law aims to create a smoke-free generation.",
+    "differ": "AP calls it groundbreaking. Fox News calls it a nationwide crackdown.",
+    "missing": "The law bans sales. Smoking itself is not a crime."
+   }
+  },
+  {
+   "id": "gwr",
+   "title": "GWR train drivers offered 18% pay rise",
+   "summary": "In return, Sunday working would change and extra pay for Sundays would end.",
+   "why": "It could mean fewer cancelled trains on Sundays.",
+   "region": "uk",
+   "area": "South West",
+   "topic": "Travel",
+   "importance": 56,
+   "compare": {
+    "agree": "The offer is 18%.",
+    "differ": "The Sun says average pay could pass £80,000. The Times calls it historic.",
+    "missing": "It is an offer, not a final deal, in most reports."
+   }
+  },
+  {
+   "id": "veterans",
+   "title": "Veterans told to repay up to £91,000 after pension errors",
+   "summary": "The Telegraph reports claims of a cover-up. The Ministry of Defence denies one.",
+   "why": "Some former troops face large bills for mistakes they may not have made.",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Money",
+   "importance": 58,
+   "compare": {
+    "agree": "Some veterans are being asked to repay large sums.",
+    "differ": "GB News quotes critics calling it a \"staggering betrayal\". The Daily Mail calls it a blunder.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "farage",
+   "title": "Nigel Farage marries Laure Ferrari",
+   "summary": "The Reform UK leader married his long-term partner, a French politician, on New Year's Eve.",
+   "why": "",
+   "region": "uk",
+   "area": "UK-wide",
+   "topic": "Politics",
+   "importance": 34,
+   "compare": {
+    "agree": "The wedding was a surprise and had not been announced.",
+    "differ": "The Guardian highlights that George Cottrell was best man.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "starmerarson",
+   "title": "Man jailed for arson at Starmer's home deported and freed",
+   "summary": "Reports say he is now living in Hungary, months after being given a seven-year sentence.",
+   "why": "It raises questions about how prison transfers work.",
    "region": "uk",
    "area": "UK-wide",
    "topic": "Crime",
-   "importance": 46,
-   "compare": {
-    "agree": "Police are concerned about the trend.",
-    "differ": "The Times calls it a crackdown. Local papers report a teenager arrested in Essex.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "emptyhomes",
-   "title": "Councils failing to use powers over empty homes",
-   "summary": "An Independent investigation says councils rarely use their powers to take over empty properties.",
-   "why": "Empty homes could help people who need housing.",
-   "region": "uk",
-   "area": "UK-wide",
-   "topic": "Housing",
    "importance": 50,
    "compare": {
-    "agree": "",
-    "differ": "Only the Independent's report was found.",
+    "agree": "He has been deported and is no longer in prison.",
+    "differ": "The Times says he is living freely in Hungary.",
+    "missing": "The government's explanation was not in the headlines seen."
+   }
+  },
+  {
+   "id": "pimlico",
+   "title": "Pimlico Plumbers used workaround on workers' rights, tribunal finds",
+   "summary": "The Guardian says the firm avoided classing its engineers as workers.",
+   "why": "Worker status brings rights such as holiday pay.",
+   "region": "uk",
+   "area": "London",
+   "topic": "Work",
+   "importance": 46,
+   "compare": {
+    "agree": "The tribunal found the firm used a workaround.",
+    "differ": "",
     "missing": ""
    }
   },
   {
-   "id": "rigby",
-   "title": "Lee Rigby's killer in court over alleged attack on officer",
-   "summary": "Michael Adebolajo is charged with attacking a prison officer at HMP Full Sutton, near York.",
-   "why": "It raises concerns about staff safety in high-security prisons.",
-   "region": "uk",
-   "area": "England-wide",
-   "topic": "Courts",
-   "importance": 41,
+   "id": "freezers",
+   "title": "Russian woman wanted over supermarket freezer hacks",
+   "summary": "Police say a 23-year-old is linked to cyberattacks on shops across Europe. German police are leading the search.",
+   "why": "It shows how hackers can disrupt food supplies.",
+   "region": "europe",
+   "area": "Germany",
+   "topic": "Technology",
+   "importance": 47,
    "compare": {
-    "agree": "He has been charged and has appeared in court.",
+    "agree": "A 23-year-old Russian woman is wanted.",
     "differ": "",
-    "missing": "The case has not been tried."
+    "missing": "She has not been convicted."
+   }
+  },
+  {
+   "id": "battersea",
+   "title": "Arrest after man, 79, stabbed to death in Battersea",
+   "summary": "The victim has been named as Jason Ellington. A man was arrested on suspicion of murder.",
+   "why": "",
+   "region": "uk",
+   "area": "London",
+   "topic": "Crime",
+   "importance": 45,
+   "compare": {
+    "agree": "One man has been arrested.",
+    "differ": "",
+    "missing": ""
    }
   },
   {
    "id": "slough",
-   "title": "Man killed in New Year's Day triple stabbing in Slough",
-   "summary": "Another man is seriously hurt and a woman has arm injuries. Two people were arrested on suspicion of murder.",
+   "title": "Two held over fatal New Year stabbing in Slough",
+   "summary": "One man died, another is seriously hurt and a woman has arm injuries.",
    "why": "",
    "region": "uk",
    "area": "South East",
    "topic": "Crime",
-   "importance": 55,
+   "importance": 48,
    "compare": {
-    "agree": "One man died and two people were hurt.",
+    "agree": "Two people were arrested on suspicion of murder.",
     "differ": "",
     "missing": "Nobody had been charged in the reports seen."
    }
   },
   {
-   "id": "ambulance",
-   "title": "London Ambulance Service has its busiest year",
-   "summary": "It took more than 2.3 million 999 calls in 2026, up 6.2% on the previous record.",
-   "why": "Rising demand puts pressure on response times.",
-   "region": "uk",
-   "area": "London",
-   "topic": "Health",
-   "importance": 56,
-   "compare": {
-    "agree": "2026 was its busiest year.",
-    "differ": "",
-    "missing": "The figures come from the ambulance service."
-   }
-  },
-  {
-   "id": "eltham",
-   "title": "Second teenager charged with murdering boy, 17, in Eltham",
-   "summary": "Archie Cruxton was found with stab wounds after a car crash in south-east London.",
+   "id": "leedspark",
+   "title": "Five arrested after man, 20, dies near Leeds park",
+   "summary": "He was found near Roundhay Park early on New Year's Day.",
    "why": "",
    "region": "uk",
-   "area": "London",
-   "topic": "Courts",
-   "importance": 43,
-   "compare": {
-    "agree": "",
-    "differ": "Only the BBC's report was found.",
-    "missing": "The case has not been tried."
-   }
-  },
-  {
-   "id": "wildcats",
-   "title": "Wildcats breed in England for first time in a century",
-   "summary": "The animals are breeding freely in Somerset after being wiped out in England.",
-   "why": "It is a rare success for returning a lost native animal.",
-   "region": "uk",
-   "area": "South West",
-   "topic": "Environment",
-   "importance": 43,
-   "compare": {
-    "agree": "The wildcats are breeding in the wild.",
-    "differ": "The Telegraph and GB News say it is the first time since the 19th century.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "marybell",
-   "title": "Mary Bell, who killed two boys in 1968, dies",
-   "summary": "She was a child herself when she killed Martin Brown, four, and Brian Howe, three, in Newcastle. The victims' family were told of her death.",
-   "why": "The case shaped debate about children who kill.",
-   "region": "uk",
-   "area": "North East",
+   "area": "Yorkshire and the Humber",
    "topic": "Crime",
-   "importance": 40,
+   "importance": 48,
    "compare": {
-    "agree": "Her death has been confirmed by several outlets.",
-    "differ": "Sky News gives her age at the time as 10, and the Guardian as 11.",
-    "missing": ""
+    "agree": "Five people were arrested.",
+    "differ": "",
+    "missing": "Nobody had been charged in the reports seen."
    }
   },
   {
-   "id": "york",
-   "title": "Body found in Yorkshire Dales search for woman, 90",
-   "summary": "The woman had been missing near a river. Several rescue teams joined the search.",
+   "id": "manstab",
+   "title": "Man critically hurt in north Manchester stabbing",
+   "summary": "It happened early on New Year's Day after a celebration, the Manchester Evening News says.",
    "why": "",
    "region": "uk",
-   "area": "Yorkshire and the Humber",
-   "topic": "Local",
-   "importance": 34,
+   "area": "North West",
+   "topic": "Crime",
+   "importance": 44,
    "compare": {
-    "agree": "A body has been found.",
+    "agree": "The man is fighting for his life.",
     "differ": "",
     "missing": ""
    }
   },
   {
-   "id": "tourist",
-   "title": "Mayors weigh up charging visitors to stay overnight",
-   "summary": "A BBC report says a visitor levy could be a key question for Yorkshire's mayors this year.",
-   "why": "It could raise money for local services but add to holiday costs.",
+   "id": "teencar",
+   "title": "Teenager dies after car carrying seven people crashes",
+   "summary": "Three others were hurt in the New Year's Day crash. Police arrested five men.",
+   "why": "",
    "region": "uk",
-   "area": "Yorkshire and the Humber",
-   "topic": "Politics",
+   "area": "England-wide",
+   "topic": "Local",
+   "importance": 46,
+   "compare": {
+    "agree": "One teenager died and five men were arrested.",
+    "differ": "",
+    "missing": "The cause has not been confirmed."
+   }
+  },
+  {
+   "id": "hoarding",
+   "title": "Birmingham campaigners want action as hoarding rises",
+   "summary": "They are asking the government to do more.",
+   "why": "Hoarding can make homes unsafe and often goes unseen.",
+   "region": "uk",
+   "area": "West Midlands",
+   "topic": "Health",
    "importance": 38,
    "compare": {
     "agree": "",
-    "differ": "Nation.Cymru asks whether Wales has the balance right on its own tourist tax.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "birmingham",
-   "title": "Bins and bad landlords top Birmingham's list for 2027",
-   "summary": "The BBC looks at the big problems facing the city this year.",
-   "why": "Council services affect more than a million people.",
-   "region": "uk",
-   "area": "West Midlands",
-   "topic": "Local",
-   "importance": 44,
-   "compare": {
-    "agree": "",
     "differ": "Only the BBC's report was found.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "mancs",
-   "title": "Manchester family of five spends New Year in hotel",
-   "summary": "The Manchester Evening News says they lost everything and are living out of a hotel.",
-   "why": "It shows how fast a family can lose its home.",
-   "region": "uk",
-   "area": "North West",
-   "topic": "Local",
-   "importance": 33,
-   "compare": {
-    "agree": "",
-    "differ": "Only the Manchester Evening News was found covering this.",
     "missing": ""
    }
   },
   {
    "id": "motorway",
-   "title": "Crashes close Scottish motorways in icy conditions",
-   "summary": "The Scottish Daily Express and the Scottish Sun report closures on New Year's Day.",
+   "title": "Baby girl among five badly hurt in motorway crash",
+   "summary": "The eight-month-old was in the back of a car on the main motorway linking Scotland and England.",
    "why": "",
    "region": "uk",
    "area": "Scotland",
-   "topic": "Travel",
-   "importance": 44,
+   "topic": "Local",
+   "importance": 50,
    "compare": {
-    "agree": "Roads were shut after crashes.",
+    "agree": "Five people have serious injuries.",
     "differ": "",
-    "missing": "Check for updates, as roads may have reopened."
+    "missing": ""
    }
   },
   {
-   "id": "munro",
-   "title": "Rescuers bring two walkers off mountain on Hogmanay",
-   "summary": "The men got into trouble on Ben Lui in snow, with an avalanche below them.",
-   "why": "Rescue teams are mostly volunteers.",
+   "id": "benefits",
+   "title": "Scotland's benefits agency criticised over £3.2m expenses",
+   "summary": "The money went on travel and hotels for staff, the Scottish Daily Express says.",
+   "why": "The agency pays benefits to some of Scotland's poorest people.",
    "region": "uk",
    "area": "Scotland",
-   "topic": "Local",
-   "importance": 34,
+   "topic": "Politics",
+   "importance": 47,
+   "compare": {
+    "agree": "The bill was more than £3 million.",
+    "differ": "The Herald reports critics calling it reckless. The Express calls it the \"SNP benefits agency\".",
+    "missing": "The agency's reply was not in the headlines seen."
+   }
+  },
+  {
+   "id": "paisley",
+   "title": "Police investigate rape of woman, 19, in Paisley",
+   "summary": "She was attacked by a stranger in a car park early on New Year's Day.",
+   "why": "",
+   "region": "uk",
+   "area": "Scotland",
+   "topic": "Crime",
+   "importance": 43,
+   "compare": {
+    "agree": "Reports say the attacker was a stranger.",
+    "differ": "",
+    "missing": ""
+   }
+  },
+  {
+   "id": "sepsis",
+   "title": "Wrexham boy, five, dies from sepsis after mild fever",
+   "summary": "Archer Silver was diagnosed with sepsis and type 1 diabetes, the BBC reports.",
+   "why": "Sepsis can develop quickly. Call 999 if a child is very drowsy, hard to wake or struggling to breathe.",
+   "region": "uk",
+   "area": "Wales",
+   "topic": "Health",
+   "importance": 50,
    "compare": {
     "agree": "",
     "differ": "Only the BBC's report was found.",
@@ -764,78 +801,78 @@
    }
   },
   {
-   "id": "waleshealth",
-   "title": "Campaigners criticise choice of Welsh health board chief",
-   "summary": "Nation.Cymru reports objections to the new appointment.",
-   "why": "Health boards run NHS care in Wales.",
+   "id": "walesnuclear",
+   "title": "South Wales could get nuclear plant without UK sign-off",
+   "summary": "The Guardian reports that the UK government may not need to approve it.",
+   "why": "Nuclear plants bring jobs and power, but also safety questions.",
    "region": "uk",
    "area": "Wales",
-   "topic": "Health",
-   "importance": 45,
+   "topic": "Energy",
+   "importance": 54,
    "compare": {
     "agree": "",
-    "differ": "Only Nation.Cymru was found covering this.",
+    "differ": "Only the Guardian was found covering this.",
     "missing": ""
    }
   },
   {
-   "id": "waleswater",
-   "title": "Welsh ministers receive report on water pollution",
-   "summary": "The report looks at what Nation.Cymru calls a water pollution crisis.",
-   "why": "Clean rivers and seas matter for health, wildlife and tourism.",
+   "id": "newport",
+   "title": "Newport's medieval ship stuck in storage over funding gap",
+   "summary": "The BBC says a budget \"black hole\" is holding up plans to display it.",
+   "why": "The ship is older than the Mary Rose and known around the world.",
    "region": "uk",
    "area": "Wales",
-   "topic": "Environment",
+   "topic": "Local",
+   "importance": 33,
+   "compare": {
+    "agree": "",
+    "differ": "Only the BBC's report was found.",
+    "missing": ""
+   }
+  },
+  {
+   "id": "codown",
+   "title": "Man charged with murder of woman, 85, in County Down",
+   "summary": "A 61-year-old was due in court in Belfast today over the death in Ballyhornan.",
+   "why": "",
+   "region": "uk",
+   "area": "Northern Ireland",
+   "topic": "Courts",
    "importance": 46,
    "compare": {
-    "agree": "",
-    "differ": "Only Nation.Cymru was found covering this.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "nitobacco",
-   "title": "Vaping worries remain as Northern Ireland starts tobacco ban",
-   "summary": "Health Minister Robbie Butler calls the new law bold and historic.",
-   "why": "The ban covers tobacco, so vaping is a separate question.",
-   "region": "uk",
-   "area": "Northern Ireland",
-   "topic": "Health",
-   "importance": 48,
-   "compare": {
-    "agree": "The law is seen as a major step for public health.",
-    "differ": "Belfast Live stresses the breakthrough. The BBC notes worries about vaping.",
-    "missing": ""
-   }
-  },
-  {
-   "id": "oneill",
-   "title": "O'Neill calls 2027 a defining year for Northern Ireland",
-   "summary": "The first minister says this year's Assembly and council elections will be the most important in generations.",
-   "why": "Voters will choose who runs Stormont and local councils.",
-   "region": "uk",
-   "area": "Northern Ireland",
-   "topic": "Politics",
-   "importance": 47,
-   "compare": {
-    "agree": "She stresses the importance of 2027.",
+    "agree": "A man has been charged.",
     "differ": "",
-    "missing": ""
+    "missing": "The case has not been tried."
    }
   },
   {
-   "id": "nicouncillor",
-   "title": "Belfast councillor says man tried to hit him",
-   "summary": "Séamas de Faoite says it happened after he bought groceries at Forestside Shopping Centre.",
-   "why": "It adds to worries about the safety of politicians.",
+   "id": "niattack",
+   "title": "Man seriously hurt in 'unprovoked' east Belfast attack",
+   "summary": "He is in his 30s and was attacked near Castlereagh Road on New Year's Eve. Police want witnesses to come forward.",
+   "why": "",
    "region": "uk",
    "area": "Northern Ireland",
    "topic": "Crime",
    "importance": 39,
    "compare": {
-    "agree": "He says a man tried to attack him.",
+    "agree": "Police call the attack shocking and unprovoked.",
     "differ": "",
-    "missing": "This is the councillor's account."
+    "missing": ""
+   }
+  },
+  {
+   "id": "nideath",
+   "title": "Safety watchdog investigates man's death in County Tyrone",
+   "summary": "Police were called to the Learmore Road area of Killen on New Year's Eve.",
+   "why": "",
+   "region": "uk",
+   "area": "Northern Ireland",
+   "topic": "Local",
+   "importance": 35,
+   "compare": {
+    "agree": "The health and safety body is investigating.",
+    "differ": "",
+    "missing": "The cause has not been given."
    }
   }
  ]
